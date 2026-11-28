@@ -115,7 +115,7 @@ proxy-groups:
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies: [主機場(HK), 主機場(HK直連), 副機場(HK), 國際互聯]
-- name: 自由論壇
+- name: 國際論壇
   icon: https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/reddit(1).png
   hidden: false
   type: select
@@ -383,7 +383,7 @@ rules:
   - RULE-SET,CN_Domain,國內直連
   #- GEOSITE,cn,國內直連
   - RULE-SET,MY_PROXY,國際互聯
-  - GEOSITE,reddit,自由論壇
+  - GEOSITE,reddit,國際論壇
   #- RULE-SET,AI,人工智能
   - GEOSITE,category-ai-!cn,人工智能
   #- RULE-SET,TikTok,國際抖音
