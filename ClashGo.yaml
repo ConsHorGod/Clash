@@ -165,7 +165,6 @@ proxy-groups:
   hidden: true
   type: url-test
   url: https://www.gstatic.com/generate_204
-  interval: 600
   filter: 香港
   use: [主機場]
 - name: 主機場(HK直連)
@@ -174,7 +173,6 @@ proxy-groups:
   hidden: true
   type: url-test
   url: https://www.gstatic.com/generate_204
-  interval: 600
   filter: ^(?!.*?香港).*HK
   use: [主機場]
 - name: 副機場(HK)
@@ -183,7 +181,6 @@ proxy-groups:
   hidden: true
   type: url-test
   url: https://www.gstatic.com/generate_204
-  interval: 600
   filter: 香港|HK
   use: [副機場]
 - name: 主機場(JP)
@@ -192,7 +189,6 @@ proxy-groups:
   hidden: true
   type: url-test
   url: https://www.gstatic.com/generate_204
-  interval: 600
   filter: 日本
   use: [主機場]
 - name: 主機場(JP直連)
@@ -201,7 +197,6 @@ proxy-groups:
   hidden: true
   type: url-test
   url: https://www.gstatic.com/generate_204
-  interval: 600
   filter: JP 0
   use: [主機場]
 - name: 副機場(JP)
@@ -210,7 +205,6 @@ proxy-groups:
   hidden: true
   type: url-test
   url: https://www.gstatic.com/generate_204
-  interval: 600
   filter: 日本|JP
   use: [副機場]
 - name: 主機場(US)
@@ -219,7 +213,6 @@ proxy-groups:
   hidden: true
   type: url-test
   url: https://www.gstatic.com/generate_204
-  interval: 600
   filter: 美国
   use: [主機場]
 - name: 主機場(US直連)
@@ -228,7 +221,6 @@ proxy-groups:
   hidden: true
   type: url-test
   url: https://www.gstatic.com/generate_204
-  interval: 600
   filter: US 0
   use: [主機場]
 - name: 副機場(US)
@@ -237,7 +229,6 @@ proxy-groups:
   hidden: true
   type: url-test
   url: https://www.gstatic.com/generate_204
-  interval: 600
   filter: 美国|US
   use: [副機場]
 - name: 其它機場(HK)
@@ -246,7 +237,6 @@ proxy-groups:
   hidden: true
   type: url-test
   url: https://www.gstatic.com/generate_204
-  interval: 600
   filter: '香港|HK'
   use: [其它機場]
 - name: 急救機場
@@ -255,7 +245,6 @@ proxy-groups:
   hidden: false
   type: url-test
   url: https://www.gstatic.com/generate_204
-  interval: 600
   use: [急救機場]
 - name: 國內直連
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/CN.png
@@ -276,7 +265,7 @@ proxy-providers:
     health-check:
       enable: true
       url: https://www.gstatic.com/generate_204
-      interval: 300
+      interval: 600
   副機場:
     type: http
     path: ./provide/副機場.yml
@@ -286,7 +275,7 @@ proxy-providers:
     health-check:
       enable: true
       url: https://www.gstatic.com/generate_204
-      interval: 300
+      interval: 600
   急救機場:
     type: http
     path: ./provide/急救機場.yml
@@ -296,7 +285,7 @@ proxy-providers:
     health-check:
       enable: true
       url: https://www.gstatic.com/generate_204
-      interval: 300
+      interval: 600
   其它機場:
     type: http
     path: ./provide/其它機場.yml
@@ -306,7 +295,7 @@ proxy-providers:
     health-check:
       enable: true
       url: https://www.gstatic.com/generate_204
-      interval: 300
+      interval: 600
 #>>>>>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<<<<<<<
 #>>>>>>>>>>>>>>>>>>>>>規則模板<<<<<<<<<<<<<<<<<<<<
 rule-anchor:
