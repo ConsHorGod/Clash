@@ -103,7 +103,6 @@ proxy-groups:
   hidden: false
   type: select
   url: https://www.gstatic.com/generate_204
-  interval: 300
   proxies: [主機場(HK), 主機場(JP), 主機場(US), 國際互聯]
 - name: 油管視頻
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/YouTube.png
@@ -111,7 +110,6 @@ proxy-groups:
   hidden: false
   type: select
   url: https://www.gstatic.com/generate_204
-  interval: 300
   proxies: [主機場(HK), 主機場(HK直連), 主機場(JP), 主機場(JP直連), 主機場(US), 主機場(US直連), 副機場(HK), 副機場(JP), 副機場(US), 國際互聯]
 - name: 飛機電報
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Telegram.png
@@ -119,7 +117,6 @@ proxy-groups:
   hidden: false
   type: select
   url: https://www.gstatic.com/generate_204
-  interval: 300
   proxies: [主機場(HK), 主機場(HK直連), 副機場(HK), 國際互聯]
 - name: 國際論壇
   icon: https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/reddit(1).png
@@ -127,7 +124,6 @@ proxy-groups:
   hidden: false
   type: select
   url: https://www.gstatic.com/generate_204
-  interval: 300
   proxies: [主機場(HK), 副機場(HK), 國際互聯]
 - name: 國際抖音
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TikTok.png
@@ -135,7 +131,6 @@ proxy-groups:
   hidden: false
   type: select
   url: https://www.gstatic.com/generate_204
-  interval: 300
   proxies: [主機場(JP), 主機場(JP直連), 主機場(US), 主機場(US直連), 副機場(JP), 副機場(US)]
 - name: 推特社交
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Twitter.png
@@ -143,7 +138,6 @@ proxy-groups:
   hidden: false
   type: select
   url: https://www.gstatic.com/generate_204
-  interval: 300
   proxies: [主機場(HK), 主機場(HK直連), 主機場(JP), 主機場(JP直連), 主機場(US), 主機場(US直連), 副機場(HK), 副機場(JP), 副機場(US), 國際互聯]
 - name: 人工智能
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Bot.png
@@ -151,7 +145,6 @@ proxy-groups:
   hidden: false
   type: select
   url: https://www.gstatic.com/generate_204
-  interval: 300
   proxies: [主機場(JP), 主機場(US), 副機場(JP), 副機場(US)]
 - name: 廣告攔截
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/AdBlack.png
@@ -164,95 +157,105 @@ proxy-groups:
   hidden: false
   type: select
   url: https://www.gstatic.com/generate_204
-  interval: 300
   filter: ^(?!.*(US 0|JP 0|TW 0|过期|客户端|推荐|官网|失联|发布|流量|剩余|群|套餐|客服|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|香港|HK|Hong|川日|东京|大阪|泉日|埼玉|Japan|日本|JP)).*$
   use: [主機場, 副機場, 其它機場]
 - name: 主機場(HK)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
+  lazy: false
   hidden: true
   type: url-test
   url: https://www.gstatic.com/generate_204
-  interval: 300
+  interval: 600
   filter: 香港
   use: [主機場]
 - name: 主機場(HK直連)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
+  lazy: false
   hidden: true
   type: url-test
   url: https://www.gstatic.com/generate_204
-  interval: 300
+  interval: 600
   filter: ^(?!.*?香港).*HK
   use: [主機場]
 - name: 副機場(HK)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
+  lazy: false
   hidden: true
   type: url-test
   url: https://www.gstatic.com/generate_204
-  interval: 300
+  interval: 600
   filter: 香港|HK
   use: [副機場]
 - name: 主機場(JP)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Japan.png
+  lazy: false
   hidden: true
   type: url-test
   url: https://www.gstatic.com/generate_204
-  interval: 300
+  interval: 600
   filter: 日本
   use: [主機場]
 - name: 主機場(JP直連)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Japan.png
+  lazy: false
   hidden: true
   type: url-test
   url: https://www.gstatic.com/generate_204
-  interval: 300
+  interval: 600
   filter: JP 0
   use: [主機場]
 - name: 副機場(JP)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
+  lazy: false
   hidden: true
   type: url-test
   url: https://www.gstatic.com/generate_204
-  interval: 300
+  interval: 600
   filter: 日本|JP
   use: [副機場]
 - name: 主機場(US)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/United_States.png
+  lazy: false
   hidden: true
   type: url-test
   url: https://www.gstatic.com/generate_204
-  interval: 300
+  interval: 600
   filter: 美国
   use: [主機場]
 - name: 主機場(US直連)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/United_States.png
+  lazy: false
   hidden: true
   type: url-test
   url: https://www.gstatic.com/generate_204
-  interval: 300
+  interval: 600
   filter: US 0
   use: [主機場]
 - name: 副機場(US)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
+  lazy: false
   hidden: true
   type: url-test
   url: https://www.gstatic.com/generate_204
-  interval: 300
+  interval: 600
   filter: 美国|US
   use: [副機場]
 - name: 其它機場(HK)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
+  lazy: false
   hidden: true
   type: url-test
   url: https://www.gstatic.com/generate_204
-  interval: 300
+  interval: 600
   filter: '香港|HK'
   use: [其它機場]
 - name: 急救機場
   icon: https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Rookie.png
+  lazy: false
   hidden: false
   type: url-test
   url: https://www.gstatic.com/generate_204
-  interval: 300
+  interval: 600
   use: [急救機場]
 - name: 國內直連
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/CN.png
