@@ -161,7 +161,7 @@ proxy-groups:
 - name: 其它節點
   icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/AAEX.png
   lazy: false
-hidden: false
+  hidden: false
   type: select
   url: https://www.gstatic.com/generate_204
   interval: 300
