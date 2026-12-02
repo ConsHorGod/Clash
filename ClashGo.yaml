@@ -377,7 +377,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/ConsHorGod/MY_RULE/main/RULESET/ChinaMax_IP.mrs
   GLOBAL_DOMAIN:
     <<: *domain
-    url: https://github.com/ConsHorGod/Clash/raw/refs/heads/main/RULESET/Global_DOMAIN.mrs
+    url: https://github.com/ConsHorGod/Clash/raw/refs/heads/main/RULESET/Global_Domain.mrs
   GLOBAL_IP:
     <<: *ipcidr
     url: https://github.com/ConsHorGod/Clash/raw/refs/heads/main/RULESET/Global_IP.mrs
