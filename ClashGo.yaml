@@ -375,9 +375,9 @@ rule-providers:
   CN_IP:
     <<: *ipcidr
     url: https://raw.githubusercontent.com/ConsHorGod/MY_RULE/main/RULESET/ChinaMax_IP.mrs
-  Global_DOMAIN:
+  GLOBAL_DOMAIN:
     <<: *domain
-    url: https://github.com/ConsHorGod/Clash/raw/refs/heads/main/RULESET/Global_Domain.mrs
+    url: https://github.com/ConsHorGod/Clash/raw/refs/heads/main/RULESET/GLOBAL_DOMAIN.mrs
   Global_IP:
     <<: *ipcidr
     url: https://github.com/ConsHorGod/Clash/raw/refs/heads/main/RULESET/Global_IP.mrs
@@ -420,7 +420,7 @@ rules:
   - GEOIP,GOOGLE,谷歌引擎,no-resolve
   - GEOSITE,twitter,推特社交
   - GEOIP,TWITTER,推特社交,no-resolve
-  - RULE-SET,Global_DOMAIN,國際互聯
+  - RULE-SET,GLOBAL_DOMAIN,國際互聯
   - RULE-SET,Global_IP,國際互聯,no-resolve
   - RULE-SET,CN_ASN,DIRECT>>>
   #- NOT,((OR,((DST-PORT,80),(DST-PORT,443)))),DIRECT>>>
