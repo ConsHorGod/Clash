@@ -81,6 +81,7 @@ proxies:
 proxy-groups:
 - name: 國際互聯
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Global.png
+  tfo: true
   lazy: false
   hidden: false
   type: select
@@ -93,12 +94,14 @@ proxy-groups:
   proxies: [國際互聯, 國內直連]
 - name: 系統更新
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Puzzle.png
+  tfo: true
   lazy: false
   hidden: false
   type: select
   proxies: [國內直連, REJECT-DROP]
 - name: 谷歌引擎
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Google_Search.png
+  tfo: true
   lazy: false
   hidden: false
   type: select
@@ -106,6 +109,7 @@ proxy-groups:
   proxies: [主機場(HK), 主機場(JP), 主機場(US), 國際互聯]
 - name: 油管視頻
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/YouTube.png
+  tfo: true
   lazy: false
   hidden: false
   type: select
@@ -113,6 +117,7 @@ proxy-groups:
   proxies: [主機場(HK), 主機場(HK直連), 主機場(JP), 主機場(JP直連), 主機場(US), 主機場(US直連), 副機場(HK), 副機場(JP), 副機場(US), 國際互聯]
 - name: 飛機電報
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Telegram.png
+  tfo: true
   lazy: false
   hidden: false
   type: select
@@ -120,6 +125,7 @@ proxy-groups:
   proxies: [主機場(HK), 主機場(HK直連), 副機場(HK), 國際互聯]
 - name: 國際論壇
   icon: https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/reddit(1).png
+  tfo: true
   lazy: false
   hidden: false
   type: select
@@ -127,6 +133,7 @@ proxy-groups:
   proxies: [主機場(HK), 副機場(HK), 國際互聯]
 - name: 國際抖音
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TikTok.png
+  tfo: true
   lazy: false
   hidden: false
   type: select
@@ -134,6 +141,7 @@ proxy-groups:
   proxies: [主機場(JP), 主機場(JP直連), 主機場(US), 主機場(US直連), 副機場(JP), 副機場(US)]
 - name: 推特社交
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Twitter.png
+  tfo: true
   lazy: false
   hidden: false
   type: select
@@ -141,6 +149,7 @@ proxy-groups:
   proxies: [主機場(HK), 主機場(HK直連), 主機場(JP), 主機場(JP直連), 主機場(US), 主機場(US直連), 副機場(HK), 副機場(JP), 副機場(US), 國際互聯]
 - name: 人工智能
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Bot.png
+  tfo: true
   lazy: false
   hidden: false
   type: select
@@ -153,6 +162,7 @@ proxy-groups:
   proxies: [國內直連, REJECT-DROP]
 - name: 其它節點
   icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/AAEX.png
+  tfo: true
   lazy: false
   hidden: false
   type: select
@@ -161,6 +171,7 @@ proxy-groups:
   use: [主機場, 副機場, 其它機場]
 - name: 主機場(HK)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
+  tfo: true
   lazy: false
   hidden: true
   type: url-test
@@ -169,6 +180,7 @@ proxy-groups:
   use: [主機場]
 - name: 主機場(HK直連)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
+  tfo: true
   lazy: false
   hidden: true
   type: url-test
@@ -177,6 +189,7 @@ proxy-groups:
   use: [主機場]
 - name: 副機場(HK)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
+  tfo: true
   lazy: false
   hidden: true
   type: url-test
@@ -185,6 +198,7 @@ proxy-groups:
   use: [副機場]
 - name: 主機場(JP)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Japan.png
+  tfo: true
   lazy: false
   hidden: true
   type: url-test
@@ -193,6 +207,7 @@ proxy-groups:
   use: [主機場]
 - name: 主機場(JP直連)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Japan.png
+  tfo: true
   lazy: false
   hidden: true
   type: url-test
@@ -201,6 +216,7 @@ proxy-groups:
   use: [主機場]
 - name: 副機場(JP)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
+  tfo: true
   lazy: false
   hidden: true
   type: url-test
@@ -209,6 +225,7 @@ proxy-groups:
   use: [副機場]
 - name: 主機場(US)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/United_States.png
+  tfo: true
   lazy: false
   hidden: true
   type: url-test
@@ -217,6 +234,7 @@ proxy-groups:
   use: [主機場]
 - name: 主機場(US直連)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/United_States.png
+  tfo: true
   lazy: false
   hidden: true
   type: url-test
@@ -225,6 +243,7 @@ proxy-groups:
   use: [主機場]
 - name: 副機場(US)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
+  tfo: true
   lazy: false
   hidden: true
   type: url-test
@@ -233,6 +252,7 @@ proxy-groups:
   use: [副機場]
 - name: 其它機場(HK)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
+  tfo: true
   lazy: false
   hidden: true
   type: url-test
@@ -241,6 +261,7 @@ proxy-groups:
   use: [其它機場]
 - name: 急救機場
   icon: https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Rookie.png
+  tfo: true
   lazy: false
   hidden: false
   type: url-test
@@ -248,6 +269,7 @@ proxy-groups:
   use: [急救機場]
 - name: 國內直連
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/CN.png
+  tfo: true
   hidden: true
   type: select
   url: http://mirrors.aliyun.com/generate_204
