@@ -378,9 +378,9 @@ rule-providers:
   GLOBAL_DOMAIN:
     <<: *domain
     url: https://github.com/ConsHorGod/Clash/raw/refs/heads/main/RULESET/GLOBAL_DOMAIN.mrs
-  Global_IP:
+  GLOBAL_IP:
     <<: *ipcidr
-    url: https://github.com/ConsHorGod/Clash/raw/refs/heads/main/RULESET/Global_IP.mrs
+    url: https://github.com/ConsHorGod/Clash/raw/refs/heads/main/RULESET/GLOBAL_IP.mrs
   #AI:
     #<<: *domain
     #url: https://raw.githubusercontent.com/DustinWin/ruleset_geodata/mihomo-ruleset/ai.mrs
@@ -421,7 +421,7 @@ rules:
   - GEOSITE,twitter,推特社交
   - GEOIP,TWITTER,推特社交,no-resolve
   - RULE-SET,GLOBAL_DOMAIN,國際互聯
-  - RULE-SET,Global_IP,國際互聯,no-resolve
+  - RULE-SET,GLOBAL_IP,國際互聯,no-resolve
   - RULE-SET,CN_ASN,DIRECT>>>
   #- NOT,((OR,((DST-PORT,80),(DST-PORT,443)))),DIRECT>>>
   - MATCH,國際互聯,dns-failed
