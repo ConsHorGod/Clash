@@ -56,7 +56,7 @@ dns:
     "RULE-SET:iOS_OTA": ["system"]
     "GEOSITE:apple": ["system"]
     "RULE-SET:MY_DIRECT": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
-    "RULE-SET:CN_Domain": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
+    "RULE-SET:CN_DOMAIN": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
     "RULE-SET:CN_ASN": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
 # 嗅探配置
 sniffer:
@@ -369,13 +369,13 @@ rule-providers:
   CN_ASN:
     <<: *classical
     url: https://raw.githubusercontent.com/ConsHorGod/MY_RULE/main/RULESET/China_ASN.yaml
-  CN_Domain:
+  CN_DOMAIN:
     <<: *domain
     url: https://raw.githubusercontent.com/ConsHorGod/MY_RULE/main/RULESET/ChinaMax_Domain.mrs
   CN_IP:
     <<: *ipcidr
     url: https://raw.githubusercontent.com/ConsHorGod/MY_RULE/main/RULESET/ChinaMax_IP.mrs
-  Global_Domain:
+  Global_DOMAIN:
     <<: *domain
     url: https://github.com/ConsHorGod/Clash/raw/refs/heads/main/RULESET/Global_Domain.mrs
   Global_IP:
@@ -405,7 +405,7 @@ rules:
   - GEOSITE,apple,DIRECT>>>
   - RULE-SET,CN_IP,DIRECT>>>,no-resolve
   #- GEOIP,CN,DIRECT>>>,no-resolve
-  - RULE-SET,CN_Domain,DIRECT>>>
+  - RULE-SET,CN_DOMAIN,DIRECT>>>
   #- GEOSITE,cn,DIRECT>>>
   - RULE-SET,MY_PROXY,國際互聯
   - GEOSITE,reddit,國際論壇
@@ -420,7 +420,7 @@ rules:
   - GEOIP,GOOGLE,谷歌引擎,no-resolve
   - GEOSITE,twitter,推特社交
   - GEOIP,TWITTER,推特社交,no-resolve
-  - RULE-SET,Global_Domain,國際互聯
+  - RULE-SET,Global_DOMAIN,國際互聯
   - RULE-SET,Global_IP,國際互聯,no-resolve
   - RULE-SET,CN_ASN,DIRECT>>>
   #- NOT,((OR,((DST-PORT,80),(DST-PORT,443)))),DIRECT>>>
