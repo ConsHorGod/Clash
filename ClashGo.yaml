@@ -56,7 +56,7 @@ dns:
     "RULE-SET:iOS_OTA": ["system"]
     "GEOSITE:apple": ["system"]
     "RULE-SET:MY_DIRECT": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
-    "RULE-SET:CN_DOMAIN": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
+    #"RULE-SET:CN_DOMAIN": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
     "GEOSITE:cn": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
     "RULE-SET:CN_ASN": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
 # 嗅探配置
