@@ -32,7 +32,11 @@ tun:
   auto-redirect: false
   auto-detect-interface: true
   loopback-address: ["127.0.0.1", "::1"]
-# DNS 配置
+# 固定IP
+hosts:
+  "dns.alidns.com": ["223.5.5.5"]
+  "doh.pub": ["119.29.29.29"]
+# DNS設置
 dns:
   enable: true
   listen: :23453
@@ -51,6 +55,7 @@ dns:
   nameserver: ["https://cloudflare-dns.com/dns-query", "https://dns.google/dns-query"]
   direct-nameserver: ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
   direct-nameserver-follow-policy: true
+# DNS分流
   nameserver-policy:
     "RULE-SET:LAN": ["system"]
     "RULE-SET:iOS_OTA": ["system"]
@@ -60,9 +65,7 @@ dns:
     "GEOSITE:douyin": [180.184.1.1]
     "GEOSITE:cn": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
     "RULE-SET:CN_ASN": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
-  hosts:
-    "dns.alidns.com": ["223.5.5.5"]
-    "doh.pub": ["119.29.29.29"]
+
 # 嗅探配置
 sniffer:
   enable: true
