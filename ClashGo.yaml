@@ -387,10 +387,6 @@ rule-providers:
 #>>>>>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<<<<<<<
 #>>>>>>>>>>>>>>>>>>>>>分流規則<<<<<<<<<<<<<<<<<<<<
 rules:
-  - DOMAIN,dns.alidns.com,DIRECT
-  - DOMAIN,doh.pub,DIRECT
-  - DOMAIN,dns.google,國際互聯
-  - DOMAIN,cloudflare-dns.com,國際互聯
   - RULE-SET,LAN,DIRECT
   - RULE-SET,LAN_IP,DIRECT,no-resolve
   - RULE-SET,iOS_PUSH(DOMAIN),通知推送
