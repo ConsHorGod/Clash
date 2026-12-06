@@ -60,8 +60,6 @@ dns:
     "RULE-SET:LAN": ["system"]
     "RULE-SET:iOS_OTA": ["system"]
     "GEOSITE:apple": ["system"]
-    "DOMAIN:dns.alidns.com": ["https://dns.alidns.com/dns-query"]
-    "DOMAIN:doh.pub": ["https://doh.pub/dns-query"]
     "RULE-SET:MY_DIRECT": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
     #"RULE-SET:CN_DOMAIN": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
     "GEOSITE:douyin": [180.184.1.1]
