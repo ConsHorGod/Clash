@@ -63,8 +63,6 @@ dns:
     "RULE-SET:MY_DIRECT": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
     #"RULE-SET:CN_DOMAIN": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
     "GEOSITE:douyin": [180.184.1.1]
-    "GEOSITE:tencent": ["https://doh.pub/dns-query"]
-    "GEOSITE:alibaba": ["https://dns.alidns.com/dns-query"]
     "GEOSITE:cn": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
     "RULE-SET:CN_ASN": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
 
@@ -404,9 +402,6 @@ rules:
   - RULE-SET,MY_REJECT,REJECT-DROP,no-resolve
   - RULE-SET,AD_Block,廣告攔截,no-resolve
   - RULE-SET,MY_DIRECT,DIRECT
-  - GEOSITE,douyin,DIRECT
-  - GEOSITE,tencent,DIRECT
-  - GEOSITE,alibaba,DIRECT
   - GEOSITE,apple,DIRECT
   #- RULE-SET,CN_IP,DIRECT,no-resolve
   - GEOIP,CN,DIRECT,no-resolve
