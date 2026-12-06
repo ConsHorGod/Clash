@@ -52,6 +52,8 @@ dns:
   direct-nameserver: ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
   direct-nameserver-follow-policy: true
   nameserver-policy:
+    "dns.alidns.com": ["223.5.5.5"]
+    "doh.pub": ["119.29.29.29"]
     "RULE-SET:LAN": ["system"]
     "RULE-SET:iOS_OTA": ["system"]
     "GEOSITE:apple": ["system"]
