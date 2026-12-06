@@ -60,8 +60,6 @@ dns:
     "RULE-SET:LAN": ["system"]
     "RULE-SET:iOS_OTA": ["system"]
     "GEOSITE:apple": ["system"]
-    "GEOSITE:tencent": ["https://doh.pub/dns-query"]
-    "GEOSITE:alibaba": ["https://dns.alidns.com/dns-query"]
     "GEOSITE:douyin": ["180.184.1.1"]
     "RULE-SET:MY_DIRECT": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
     #"RULE-SET:CN_DOMAIN": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
