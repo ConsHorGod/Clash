@@ -52,8 +52,6 @@ dns:
   direct-nameserver: ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
   direct-nameserver-follow-policy: true
   nameserver-policy:
-    "dns.alidns.com": ["223.5.5.5"]
-    "doh.pub": ["119.29.29.29"]
     "RULE-SET:LAN": ["system"]
     "RULE-SET:iOS_OTA": ["system"]
     "GEOSITE:apple": ["system"]
@@ -62,6 +60,9 @@ dns:
     "GEOSITE:douyin": [180.184.1.1]
     "GEOSITE:cn": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
     "RULE-SET:CN_ASN": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
+  hosts:
+    "dns.alidns.com": ["223.5.5.5", "223.6.6.6"]
+    "doh.pub": ["119.29.29.29"]
 # 嗅探配置
 sniffer:
   enable: true
