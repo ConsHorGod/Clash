@@ -61,8 +61,8 @@ dns:
     "GEOSITE:cn": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
     "RULE-SET:CN_ASN": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
   hosts:
-    "dns.alidns.com": ["223.5.5.5", "223.6.6.6"]
-    "doh.pub": ["119.29.29.29", "120.53.53.53"]
+    "dns.alidns.com": ["223.5.5.5"]
+    "doh.pub": ["119.29.29.29"]
 # 嗅探配置
 sniffer:
   enable: true
