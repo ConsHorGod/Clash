@@ -57,6 +57,7 @@ dns:
     "GEOSITE:apple": ["system"]
     "RULE-SET:MY_DIRECT": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
     "RULE-SET:CN_DOMAIN": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
+    "GEOSITE:cn": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
     "RULE-SET:CN_ASN": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
 # 嗅探配置
 sniffer:
@@ -361,18 +362,18 @@ rule-providers:
   CN_ASN:
     <<: *classical
     url: https://raw.githubusercontent.com/ConsHorGod/MY_RULE/main/RULESET/China_ASN.yaml
-  CN_DOMAIN:
-    <<: *domain
-    url: https://raw.githubusercontent.com/ConsHorGod/MY_RULE/main/RULESET/ChinaMax_Domain.mrs
-  CN_IP:
-    <<: *ipcidr
-    url: https://raw.githubusercontent.com/ConsHorGod/MY_RULE/main/RULESET/ChinaMax_IP.mrs
-  GLOBAL_DOMAIN:
-    <<: *domain
-    url: https://github.com/ConsHorGod/Clash/raw/refs/heads/main/RULESET/Global_Domain.mrs
-  GLOBAL_IP:
-    <<: *ipcidr
-    url: https://github.com/ConsHorGod/Clash/raw/refs/heads/main/RULESET/Global_IP.mrs
+  #CN_DOMAIN:
+    #<<: *domain
+    #url: https://raw.githubusercontent.com/ConsHorGod/MY_RULE/main/RULESET/ChinaMax_Domain.mrs
+  #CN_IP:
+    #<<: *ipcidr
+    #url: https://raw.githubusercontent.com/ConsHorGod/MY_RULE/main/RULESET/ChinaMax_IP.mrs
+  #GLOBAL_DOMAIN:
+    #<<: *domain
+    #url: https://github.com/ConsHorGod/Clash/raw/refs/heads/main/RULESET/Global_Domain.mrs
+  #GLOBAL_IP:
+    #<<: *ipcidr
+    #url: https://github.com/ConsHorGod/Clash/raw/refs/heads/main/RULESET/Global_IP.mrs
   #AI:
     #<<: *domain
     #url: https://raw.githubusercontent.com/DustinWin/ruleset_geodata/mihomo-ruleset/ai.mrs
@@ -395,10 +396,10 @@ rules:
   - RULE-SET,AD_Block,廣告攔截,no-resolve
   - RULE-SET,MY_DIRECT,DIRECT
   - GEOSITE,apple,DIRECT
-  - RULE-SET,CN_IP,DIRECT,no-resolve
-  #- GEOIP,CN,DIRECT,no-resolve
-  - RULE-SET,CN_DOMAIN,DIRECT
-  #- GEOSITE,cn,DIRECT
+  #- RULE-SET,CN_IP,DIRECT,no-resolve
+  - GEOIP,CN,DIRECT,no-resolve
+  #- RULE-SET,CN_DOMAIN,DIRECT
+  - GEOSITE,cn,DIRECT
   - RULE-SET,MY_PROXY,國際互聯
   - GEOSITE,reddit,國際論壇
   #- RULE-SET,AI,人工智能
@@ -412,8 +413,8 @@ rules:
   - GEOIP,GOOGLE,谷歌引擎,no-resolve
   - GEOSITE,twitter,推特社交
   - GEOIP,TWITTER,推特社交,no-resolve
-  - RULE-SET,GLOBAL_DOMAIN,國際互聯
-  - RULE-SET,GLOBAL_IP,國際互聯,no-resolve
+  #- RULE-SET,GLOBAL_DOMAIN,國際互聯
+  #- RULE-SET,GLOBAL_IP,國際互聯,no-resolve
   - RULE-SET,CN_ASN,DIRECT
   #- NOT,((OR,((DST-PORT,80),(DST-PORT,443)))),DIRECT
   - MATCH,國際互聯,dns-failed
