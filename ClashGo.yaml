@@ -399,8 +399,11 @@ rules:
   - RULE-SET,iOS_OTA,系統更新
   - RULE-SET,MY_REJECT,REJECT-DROP,no-resolve
   - RULE-SET,AD_Block,廣告攔截,no-resolve
-  - RULE-SET,MY_DIRECT,DIRECT
+  - GEOSITE,tencent,DIRECT
+  - GEOSITE,alibaba,DIRECT
+  - GEOSITE,douyin,DIRECT
   - GEOSITE,apple,DIRECT
+  - RULE-SET,MY_DIRECT,DIRECT
   #- RULE-SET,CN_IP,DIRECT,no-resolve
   - GEOIP,CN,DIRECT,no-resolve
   #- RULE-SET,CN_DOMAIN,DIRECT
