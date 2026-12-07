@@ -53,8 +53,8 @@ dns:
   direct-nameserver-follow-policy: true
 # DNS分流
   nameserver-policy:
-    "dns.alidns.com": ["223.5.5.5", "2400:3200::1"]
-    "domain:doh.pub": ["119.29.29.29", "2402:4e00::"]
+    "DOMAIN:dns.alidns.com": ["223.5.5.5", "2400:3200::1"]
+    "DOMAIN:doh.pub": ["119.29.29.29", "2402:4e00::"]
     "RULE-SET:LAN": ["system"]
     "RULE-SET:iOS_OTA": ["system"]
     "GEOSITE:apple": ["system"]
