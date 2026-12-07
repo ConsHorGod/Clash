@@ -53,17 +53,16 @@ dns:
   direct-nameserver-follow-policy: true
 # DNS分流
   nameserver-policy:
-    "DOMAIN:dns.alidns.com": ["223.5.5.5", "2400:3200::1"]
-    "DOMAIN:doh.pub": ["119.29.29.29", "2402:4e00::"]
-    "RULE-SET:LAN": ["system"]
-    "RULE-SET:iOS_OTA": ["system"]
-    "GEOSITE:apple": ["system"]
-    "GEOSITE:tencent": ["https://doh.pub/dns-query"]
-    "GEOSITE:alibaba": ["https://dns.alidns.com/dns-query"]
-    "RULE-SET:MY_DIRECT": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
-    #"RULE-SET:CN_DOMAIN": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
-    "GEOSITE:cn": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
-    "RULE-SET:CN_ASN": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
+    "dns.alidns.com": ["223.5.5.5", "2400:3200::1"]
+    "doh.pub": ["119.29.29.29", "2402:4e00::"]
+    "rule-set:LAN": ["system"]
+    "rule-set:iOS_OTA": ["system"]
+    "geosite:apple": ["system"]
+    "geosite:tencent": ["https://doh.pub/dns-query"]
+    "geosite:alibaba": ["https://dns.alidns.com/dns-query"]
+    "rule-set:MY_DIRECT": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
+    #"rule-set:CN_DOMAIN": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
+    "geosite:cn": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
 # 嗅探配置
 sniffer:
   enable: true
