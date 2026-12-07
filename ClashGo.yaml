@@ -60,6 +60,7 @@ dns:
     "geosite:apple": ["system"]
     "geosite:tencent": ["https://doh.pub/dns-query"]
     "geosite:alibaba": ["https://dns.alidns.com/dns-query"]
+    "geosite:douyin": ["180.184.1.1"]
     "rule-set:MY_DIRECT": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
     #"rule-set:CN_DOMAIN": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
     "geosite:cn": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
