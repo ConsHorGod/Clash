@@ -46,15 +46,15 @@ dns:
   fake-ip-range: 198.18.0.1/16
   fake-ip-filter-mode: rule
   fake-ip-filter: ["RULE-SET,LAN,real-ip"]
-  default-nameserver: ["223.5.5.5", "119.29.29.29"]
+  default-nameserver: ["223.5.5.5", "119.29.29.29", "2400:3200::1", "2402:4e00::"]
   proxy-server-nameserver: ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
   nameserver: ["https://cloudflare-dns.com/dns-query", "https://dns.google/dns-query"]
   direct-nameserver: ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
   direct-nameserver-follow-policy: true
 # DNS分流
   nameserver-policy:
-    "dns.alidns.com": ["223.5.5.5"]
-    "domain:doh.pub": ["119.29.29.29"]
+    "dns.alidns.com": ["223.5.5.5", "2400:3200::1"]
+    "domain:doh.pub": ["119.29.29.29", "2402:4e00::"]
     "RULE-SET:LAN": ["system"]
     "RULE-SET:iOS_OTA": ["system"]
     "GEOSITE:apple": ["system"]
