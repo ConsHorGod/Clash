@@ -32,10 +32,6 @@ tun:
   auto-redirect: false
   auto-detect-interface: true
   loopback-address: ["127.0.0.1", "::1"]
-# 固定IP
-hosts:
-  "dns.alidns.com": ["223.5.5.5"]
-  "doh.pub": ["119.29.29.29"]
 # DNS設置
 dns:
   enable: true
@@ -57,6 +53,8 @@ dns:
   direct-nameserver-follow-policy: true
 # DNS分流
   nameserver-policy:
+    "dns.alidns.com": ["223.5.5.5"]
+    "domain:doh.pub": ["119.29.29.29"]
     "RULE-SET:LAN": ["system"]
     "RULE-SET:iOS_OTA": ["system"]
     "GEOSITE:apple": ["system"]
