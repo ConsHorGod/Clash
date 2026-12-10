@@ -152,6 +152,14 @@ proxy-groups:
   type: select
   url: https://www.gstatic.com/generate_204
   proxies: [主機場(HK), 主機場(HK直連), 主機場(JP), 主機場(JP直連), 主機場(US), 主機場(US直連), 副機場(HK), 副機場(JP), 副機場(US), 國際互聯]
+- name: HBOMAX
+  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/HBO_Max.png
+  tfo: true
+  lazy: false
+  hidden: false
+  type: select
+  url: https://www.gstatic.com/generate_204
+  proxies: [主機場(HK), 主機場(HK直連), 副機場(HK)]
 - name: 人工智能
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Bot.png
   tfo: true
@@ -414,6 +422,7 @@ rules:
   - GEOSITE,tiktok,國際抖音
   - GEOSITE,telegram,飛機電報
   - GEOIP,TELEGRAM,飛機電報,no-resolve
+  - GEOSITE,hbo,HBOMAX
   - GEOSITE,youtube,油管視頻
   - GEOSITE,google,谷歌引擎
   - GEOIP,GOOGLE,谷歌引擎,no-resolve
