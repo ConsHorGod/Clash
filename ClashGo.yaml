@@ -55,7 +55,7 @@ dns:
   nameserver-policy:
     "dns.alidns.com": ["223.5.5.5"]
     "doh.pub": ["119.29.29.29"]
-    "rule-set:LAN": ["system"]
+    "rule-set:Lan": ["system"]
     "rule-set:iOS_PUSH(DOMAIN)": ["system"]
     "geosite:apple": ["system"]
     "geosite:tencent": ["https://doh.pub/dns-query"]
