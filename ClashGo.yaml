@@ -90,8 +90,9 @@ proxy-groups:
   tfo: true
   lazy: false
   hidden: false
-  type: select
-  proxies: [主機場(HK), 主機場(HK直連), 主機場(JP), 主機場(JP直連), 主機場(US), 主機場(US直連), 副機場(HK), 副機場(JP), 副機場(US), 其它節點, 急救機場, DIRECT]
+  type: fallback
+  url: https://www.gstatic.com/generate_204
+  proxies: [主機場(HK), 副機場(HK), 主機場(JP), 副機場(JP), 其它節點, 急救機場, DIRECT]
 - name: 系統通知
   icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/Final.png
   lazy: false
