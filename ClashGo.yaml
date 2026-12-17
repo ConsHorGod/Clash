@@ -422,16 +422,6 @@ rules:
   - GEOSITE,category-ai-!cn,人工智能
   #- RULE-SET,TikTok,國際抖音
   - GEOSITE,tiktok,國際抖音
-# ===== Telegram 屏蔽QUIC，强制TCP（避免UDP被限速）=====
-  - AND,((DOMAIN-SUFFIX,telegram.org),(NETWORK,UDP)),REJECT-DROP
-  - AND,((DOMAIN-SUFFIX,t.me),(NETWORK,UDP)),REJECT-DROP
-  - AND,((DOMAIN-SUFFIX,telegram-cdn.org),(NETWORK,UDP)),REJECT-DROP
-  - AND,((DOMAIN-SUFFIX,cdn-telegram.org),(NETWORK,UDP)),REJECT-DROP
-  - AND,((DOMAIN-SUFFIX,telesco.pe),(NETWORK,UDP)),REJECT-DROP
-  - AND,((IP-CIDR,91.108.0.0/16),(NETWORK,UDP)),REJECT-DROP
-  - AND,((IP-CIDR,149.154.160.0/20),(NETWORK,UDP)),REJECT-DROP
-  - AND,((IP-CIDR,5.28.192.0/18),(NETWORK,UDP)),REJECT-DROP
-  - AND,((IP-CIDR,109.239.140.0/24),(NETWORK,UDP)),REJECT-DROP
   - GEOSITE,telegram,飛機電報
   - GEOIP,TELEGRAM,飛機電報,no-resolve
   - GEOSITE,hbo,HBOMAX
