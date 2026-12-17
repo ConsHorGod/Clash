@@ -98,6 +98,7 @@ proxy-groups:
   lazy: false
   hidden: false
   type: fallback
+  url: https://www.gstatic.com/generate_204
   proxies: [國際互聯, DIRECT]
 - name: 系統更新
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Puzzle.png
@@ -111,33 +112,33 @@ proxy-groups:
   tfo: true
   lazy: false
   hidden: false
-  type: select
+  type: fallback
   url: https://www.gstatic.com/generate_204
-  proxies: [主機場(HK), 主機場(HK直連), 副機場(HK), 國際互聯]
+  proxies: [主機場(HK), 副機場(HK)]
 - name: 國際抖音
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TikTok.png
   tfo: true
   lazy: false
   hidden: false
-  type: select
+  type: fallback
   url: https://www.gstatic.com/generate_204
-  proxies: [主機場(JP), 主機場(JP直連), 主機場(US), 主機場(US直連), 副機場(JP), 副機場(US)]
+  proxies: [主機場(JP), 副機場(JP), 主機場(US), 副機場(US)]
 - name: HBOMAX
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/HBO_Max.png
   tfo: true
   lazy: false
   hidden: false
-  type: select
+  type: fallback
   url: https://www.gstatic.com/generate_204
-  proxies: [主機場(HK), 主機場(HK直連), 副機場(HK)]
+  proxies: [主機場(HK), 副機場(HK)]
 - name: 人工智能
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Bot.png
   tfo: true
   lazy: false
   hidden: false
-  type: select
+  type: fallback
   url: https://www.gstatic.com/generate_204
-  proxies: [主機場(JP), 主機場(US), 副機場(JP), 副機場(US)]
+  proxies: [主機場(JP), 副機場(JP), 主機場(US), 副機場(US)]
 - name: 廣告攔截
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/AdBlack.png
   hidden: false
