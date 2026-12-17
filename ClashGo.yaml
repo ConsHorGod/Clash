@@ -105,22 +105,6 @@ proxy-groups:
   hidden: false
   type: select
   proxies: [DIRECT, REJECT-DROP]
-- name: 谷歌引擎
-  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Google_Search.png
-  tfo: true
-  lazy: false
-  hidden: false
-  type: select
-  url: https://www.gstatic.com/generate_204
-  proxies: [主機場(HK), 主機場(JP), 主機場(US), 國際互聯]
-- name: 油管視頻
-  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/YouTube.png
-  tfo: true
-  lazy: false
-  hidden: false
-  type: select
-  url: https://www.gstatic.com/generate_204
-  proxies: [主機場(HK), 主機場(HK直連), 主機場(JP), 主機場(JP直連), 主機場(US), 主機場(US直連), 副機場(HK), 副機場(JP), 副機場(US), 國際互聯]
 - name: 飛機電報
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Telegram.png
   tfo: true
@@ -129,14 +113,6 @@ proxy-groups:
   type: select
   url: https://www.gstatic.com/generate_204
   proxies: [主機場(HK), 主機場(HK直連), 副機場(HK), 國際互聯]
-- name: 國際論壇
-  icon: https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/reddit(1).png
-  tfo: true
-  lazy: false
-  hidden: false
-  type: select
-  url: https://www.gstatic.com/generate_204
-  proxies: [主機場(HK), 副機場(HK), 國際互聯]
 - name: 國際抖音
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TikTok.png
   tfo: true
@@ -145,14 +121,6 @@ proxy-groups:
   type: select
   url: https://www.gstatic.com/generate_204
   proxies: [主機場(JP), 主機場(JP直連), 主機場(US), 主機場(US直連), 副機場(JP), 副機場(US)]
-- name: 推特社交
-  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Twitter.png
-  tfo: true
-  lazy: false
-  hidden: false
-  type: select
-  url: https://www.gstatic.com/generate_204
-  proxies: [主機場(HK), 主機場(HK直連), 主機場(JP), 主機場(JP直連), 主機場(US), 主機場(US直連), 副機場(HK), 副機場(JP), 副機場(US), 國際互聯]
 - name: HBOMAX
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/HBO_Max.png
   tfo: true
@@ -413,7 +381,6 @@ rules:
   - RULE-SET,CN_DOMAIN,DIRECT
   - RULE-SET,MY_PROXY,國際互聯
   - RULE-SET,AI,人工智能
-  - GEOSITE,category-ai-!cn,人工智能
   - RULE-SET,TikTok,國際抖音
   - GEOSITE,telegram,飛機電報
   - GEOIP,TELEGRAM,飛機電報,no-resolve
