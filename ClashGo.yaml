@@ -53,13 +53,14 @@ dns:
   direct-nameserver-follow-policy: true
 # DNS分流
   nameserver-policy:
-    #"dns.alidns.com": ["223.5.5.5"]
-    #"doh.pub": ["119.29.29.29"]
+    "dns.alidns.com": ["223.5.5.5"]
+    "doh.pub": ["119.29.29.29"]
     "rule-set:LAN": ["system"]
     "rule-set:iOS_PUSH(DOMAIN)": ["system"]
     "geosite:apple": ["system"]
     "geosite:tencent": ["https://doh.pub/dns-query"]
     "geosite:alibaba": ["https://dns.alidns.com/dns-query"]
+    "geosite:bytedance": ["180.184.1.1"]
     "rule-set:MY_DIRECT": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
     #"rule-set:CN_DOMAIN": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
     "geosite:cn": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
@@ -91,7 +92,7 @@ proxy-groups:
   hidden: false
   type: select
   proxies: [主機場(HK), 主機場(HK直連), 主機場(JP), 主機場(JP直連), 主機場(US), 主機場(US直連), 副機場(HK), 副機場(JP), 副機場(US), 其它節點, 急救機場, DIRECT]
-- name: 通知推送
+- name: 系統通知
   icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/Final.png
   lazy: false
   hidden: false
@@ -401,13 +402,14 @@ rules:
   - DOMAIN,cloudflare-dns.com,國際互聯
   - RULE-SET,LAN,DIRECT
   - RULE-SET,LAN_IP,DIRECT,no-resolve
-  - RULE-SET,iOS_PUSH(DOMAIN),通知推送
-  - RULE-SET,iOS_PUSH(IP),通知推送,no-resolve
+  - RULE-SET,iOS_PUSH(DOMAIN),系統通知
+  - RULE-SET,iOS_PUSH(IP),系統通知,no-resolve
   - RULE-SET,iOS_OTA,系統更新
   - RULE-SET,MY_REJECT,REJECT-DROP,no-resolve
   - RULE-SET,AD_Block,廣告攔截,no-resolve
   - GEOSITE,tencent,DIRECT
   - GEOSITE,alibaba,DIRECT
+  - GEOSITE,bytedance,DIRECT
   - GEOSITE,apple,DIRECT
   - RULE-SET,MY_DIRECT,DIRECT
   #- RULE-SET,CN_IP,DIRECT,no-resolve
