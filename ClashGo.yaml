@@ -45,7 +45,7 @@ dns:
   enhanced-mode: fake-ip
   fake-ip-range: 198.18.0.1/16
   fake-ip-filter-mode: rule
-  fake-ip-filter: ["rule-set,Lan,real-ip", "rule-set,iOS_PUSH(DOMAIN),real-ip", "geosite,Apple,real-ip", "domain,ads2301.asuscomm.com,real-ip"]
+  fake-ip-filter: ["rule-set,Lan,real-ip", "rule-set,iOS_PUSH(DOMAIN),real-ip", "geosite,apple,real-ip", "domain,ads2301.asuscomm.com,real-ip"]
   default-nameserver: ["223.5.5.5", "119.29.29.29"]
   proxy-server-nameserver: ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
   nameserver: ["https://cloudflare-dns.com/dns-query", "https://dns.google/dns-query"]
@@ -99,7 +99,7 @@ proxy-groups:
   hidden: false
   type: fallback
   url: https://www.gstatic.com/generate_204
-  proxies: [國際互聯, DIRECT]
+  proxies: [主機場(HK), 副機場(HK), DIRECT]
 - name: 系統更新
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Puzzle.png
   tfo: true
