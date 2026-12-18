@@ -92,7 +92,7 @@ proxy-groups:
   hidden: false
   type: fallback
   url: https://www.gstatic.com/generate_204
-  proxies: [主機場(HK), 副機場(HK), 主機場(JP), 副機場(JP), 其它節點, 急救機場, DIRECT]
+  proxies: [主機場(HK), 副機場(HK), 其它機場(HK), 主機場(JP), 副機場(JP), 其它節點, 急救機場, DIRECT]
 - name: 系統通知
   icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/Final.png
   lazy: false
@@ -114,7 +114,7 @@ proxy-groups:
   hidden: false
   type: fallback
   url: https://www.gstatic.com/generate_204
-  proxies: [主機場(HK), 副機場(HK)]
+  proxies: [主機場(HK), 副機場(HK), 其它機場(HK)]
 - name: 國際抖音
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TikTok.png
   tfo: true
@@ -130,7 +130,7 @@ proxy-groups:
   hidden: false
   type: fallback
   url: https://www.gstatic.com/generate_204
-  proxies: [主機場(HK), 副機場(HK)]
+  proxies: [主機場(HK), 副機場(HK), 其它機場(HK)]
 - name: 人工智能
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Bot.png
   tfo: true
