@@ -91,7 +91,7 @@ proxy-groups:
   tfo: true
   lazy: false
   hidden: false
-  type: fallback
+  type: select
   url: https://www.gstatic.com/generate_204
   proxies: [主機場(HK), 副機場(HK), 其它機場(HK), 主機場(JP), 副機場(JP), 其它節點, 急救機場, DIRECT]
 - name: 系統通知
@@ -113,7 +113,7 @@ proxy-groups:
   tfo: true
   lazy: false
   hidden: false
-  type: fallback
+  type: select
   url: https://www.gstatic.com/generate_204
   proxies: [主機場(HK), 副機場(HK), 其它機場(HK)]
 - name: 國際抖音
@@ -121,7 +121,7 @@ proxy-groups:
   tfo: true
   lazy: false
   hidden: false
-  type: fallback
+  type: select
   url: https://www.gstatic.com/generate_204
   proxies: [主機場(JP), 副機場(JP), 主機場(US), 副機場(US)]
 - name: HBOMAX
@@ -129,7 +129,7 @@ proxy-groups:
   tfo: true
   lazy: false
   hidden: false
-  type: fallback
+  type: select
   url: https://www.gstatic.com/generate_204
   proxies: [主機場(HK), 副機場(HK), 其它機場(HK)]
 - name: 人工智能
@@ -137,7 +137,7 @@ proxy-groups:
   tfo: true
   lazy: false
   hidden: false
-  type: fallback
+  type: select
   url: https://www.gstatic.com/generate_204
   proxies: [主機場(JP), 副機場(JP), 主機場(US), 副機場(US)]
 - name: 廣告攔截
@@ -239,7 +239,7 @@ proxy-groups:
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
   tfo: true
   lazy: false
-  hidden: true
+  hidden: false
   type: url-test
   url: https://www.gstatic.com/generate_204
   filter: '香港|HK'
