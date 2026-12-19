@@ -45,7 +45,7 @@ dns:
   enhanced-mode: fake-ip
   fake-ip-range: 198.18.0.1/16
   fake-ip-filter-mode: rule
-  fake-ip-filter: ["rule-set,Lan,real-ip","domain,dns.alidns.com,real-ip", "domain,doh.pub,real-ip", "domain,ads2301.asuscomm.com,real-ip"]
+  fake-ip-filter: ["rule-set,Lan,real-ip", "rule-set,iOS_PUSH(DOMAIN),real-ip", "domain,dns.alidns.com,real-ip", "domain,doh.pub,real-ip", "domain,ads2301.asuscomm.com,real-ip", "geosite,apple,real-ip"]
   default-nameserver: ["223.5.5.5", "119.29.29.29"]
   proxy-server-nameserver: ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
   nameserver: ["https://cloudflare-dns.com/dns-query", "https://dns.google/dns-query"]
@@ -372,21 +372,9 @@ rules:
   - DOMAIN,cloudflare-dns.com,國際互聯
   - RULE-SET,Lan,DIRECT
   - RULE-SET,Lan_IP,DIRECT,no-resolve
-  - IP-CIDR,17.0.0.0/8,系統通知 # 系統通知
-  - IP-CIDR6,2403:300:a42::/48,系統通知 # 系統通知
-  - IP-CIDR6,2403:300:a51::/48,系統通知 # 系統通知
-  - IP-CIDR6,2620:149:a44::/48,系統通知 # 系統通知
-  - IP-CIDR6,2a01:b740:a42::/48,系統通知 # 系統通知
-  - DOMAIN-SUFFIX,push.apple.com,系統通知 # 系統通知
-  - DOMAIN-SUFFIX,push.apple.com.cn,系統通知 # 系統通知
-  - DOMAIN-KEYWORD,akadns.net,系統通知 # 系統通知
-  - DOMAIN-KEYWORD,apple.com.edgekey.net,系統通知 # 系統通知
-  - DOMAIN,gdmf.apple.com,系統更新 # iOS更新、屏蔽
-  - DOMAIN,mesu.apple.com,系統更新 # iOS更新、屏蔽
-  - DOMAIN,update.cdn-apple.com,系統更新 # iOS更新、屏蔽
-  #- RULE-SET,iOS_PUSH(DOMAIN),系統通知
-  #- RULE-SET,iOS_PUSH(IP),系統通知,no-resolve
-  #- RULE-SET,iOS_OTA,系統更新
+  - RULE-SET,iOS_PUSH(DOMAIN),系統通知
+  - RULE-SET,iOS_PUSH(IP),系統通知,no-resolve
+  - RULE-SET,iOS_OTA,系統更新
   - RULE-SET,MY_REJECT,REJECT-DROP,no-resolve
   - RULE-SET,AD_Block,廣告攔截,no-resolve
   - GEOSITE,apple,DIRECT
