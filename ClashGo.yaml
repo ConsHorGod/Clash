@@ -93,7 +93,7 @@ proxy-groups:
   hidden: false
   type: select
   url: https://www.gstatic.com/generate_204
-  proxies: [主機場(HK), 副機場(HK), 其它機場(HK), 主機場(JP), 副機場(JP), 其它節點, 急救機場, DIRECT]
+  proxies: [主機場(HK), 主機場C(HK), 副機場(HK), 其它機場(HK), 主機場(JP), 副機場(JP), 其它節點, 急救機場, DIRECT]
 - name: 系統通知
   icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/Final.png
   lazy: false
@@ -115,7 +115,7 @@ proxy-groups:
   hidden: false
   type: select
   url: https://www.gstatic.com/generate_204
-  proxies: [主機場(HK), 副機場(HK), 其它機場(HK)]
+  proxies: [主機場(HK), 主機場C(HK), 副機場(HK), 其它機場(HK)]
 - name: 國際抖音
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TikTok.png
   tfo: true
@@ -123,7 +123,7 @@ proxy-groups:
   hidden: false
   type: select
   url: https://www.gstatic.com/generate_204
-  proxies: [主機場(JP), 副機場(JP), 主機場(US), 副機場(US)]
+  proxies: [主機場(JP), 主機場C(JP), 副機場(JP), 主機場(US), 副機場(US)]
 - name: HBOMAX
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/HBO_Max.png
   tfo: true
@@ -131,7 +131,7 @@ proxy-groups:
   hidden: false
   type: select
   url: https://www.gstatic.com/generate_204
-  proxies: [主機場(HK), 副機場(HK), 其它機場(HK)]
+  proxies: [主機場(HK), 主機場C(HK), 副機場(HK), 其它機場(HK)]
 - name: 人工智能
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Bot.png
   tfo: true
@@ -153,7 +153,7 @@ proxy-groups:
   type: select
   url: https://www.gstatic.com/generate_204
   filter: ^(?!.*(US 0|JP 0|TW 0|过期|客户端|推荐|官网|失联|发布|流量|剩余|群|套餐|客服|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|香港|HK|Hong|川日|东京|大阪|泉日|埼玉|Japan|日本|JP)).*$
-  use: [主機場, 副機場, 其它機場]
+  use: [主機場, 主機場C, 副機場, 其它機場]
 - name: 主機場(HK)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
   tfo: true
@@ -163,6 +163,15 @@ proxy-groups:
   url: https://www.gstatic.com/generate_204
   filter: 香港
   use: [主機場]
+- name: 主機場C(HK)
+  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
+  tfo: true
+  lazy: false
+  hidden: true
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  filter: 香港
+  use: [主機場C]
 - name: 主機場(HK直連)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
   tfo: true
@@ -190,15 +199,15 @@ proxy-groups:
   url: https://www.gstatic.com/generate_204
   filter: 日本
   use: [主機場]
-- name: 主機場(JP直連)
+- name: 主機場C(JP)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Japan.png
   tfo: true
   lazy: false
   hidden: true
   type: url-test
   url: https://www.gstatic.com/generate_204
-  filter: JP 0
-  use: [主機場]
+  filter: 日本
+  use: [主機場C]
 - name: 副機場(JP)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
   tfo: true
@@ -216,16 +225,15 @@ proxy-groups:
   type: url-test
   url: https://www.gstatic.com/generate_204
   filter: 美国
-  use: [主機場]
-- name: 主機場(US直連)
+- name: 主機場C(US)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/United_States.png
   tfo: true
   lazy: false
   hidden: true
   type: url-test
   url: https://www.gstatic.com/generate_204
-  filter: US 0
-  use: [主機場]
+  filter: 美国
+  use: [主機場C]
 - name: 副機場(US)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
   tfo: true
@@ -260,6 +268,16 @@ proxy-providers:
     path: ./provide/主機場.yml
 #>>>>>>⚠️url填寫機場訂閱⚠️<<<<<<#
     url: https://cdn2.xmrth.one/s/9dkc7icn1whs-dd913f47?clash=1
+    interval: 86400
+    health-check:
+      enable: true
+      url: https://www.gstatic.com/generate_204
+      interval: 600
+  主機場C:
+    type: http
+    path: ./provide/主機場(C).yml
+#>>>>>>⚠️url填寫機場訂閱⚠️<<<<<<#
+    url: https://cf.xmrth.one/x/r16m08mn72rm-d7632f67?clash=1&neo=0&dns=1&ipv6=1
     interval: 86400
     health-check:
       enable: true
