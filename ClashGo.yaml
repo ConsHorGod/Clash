@@ -123,7 +123,7 @@ proxy-groups:
   hidden: false
   type: select
   url: https://www.gstatic.com/generate_204
-  proxies: [主機場(JP), 主機場C(JP), 副機場(JP), 主機場(US), 副機場(US)]
+  proxies: [主機場(JP), 主機場C(JP), 副機場(JP), 主機場(US), 主機場C(US), 副機場(US)]
 - name: HBOMAX
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/HBO_Max.png
   tfo: true
@@ -139,7 +139,7 @@ proxy-groups:
   hidden: false
   type: select
   url: https://www.gstatic.com/generate_204
-  proxies: [主機場(JP), 副機場(JP), 主機場(US), 副機場(US)]
+  proxies: [主機場(JP),主機場C(JP), 副機場(JP), 主機場(US), 主機場C(US), 副機場(US)]
 - name: 廣告攔截
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/AdBlack.png
   hidden: false
@@ -225,6 +225,7 @@ proxy-groups:
   type: url-test
   url: https://www.gstatic.com/generate_204
   filter: 美国
+  use: [主機場]
 - name: 主機場C(US)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/United_States.png
   tfo: true
