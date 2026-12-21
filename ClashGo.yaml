@@ -46,25 +46,63 @@ dns:
   fake-ip-range: 198.18.0.1/16
   fake-ip-range6: fdfe:dcba:9876::1/64
   fake-ip-filter-mode: rule
-  fake-ip-filter: ["rule-set,Lan,real-ip", "rule-set,iOS_PUSH(DOMAIN),real-ip", "domain,dns.alidns.com,real-ip", "domain,doh.pub,real-ip", "domain,ads2301.asuscomm.com,real-ip", "geosite,apple,real-ip"]
-  default-nameserver: ["223.5.5.5", "119.29.29.29"]
-  proxy-server-nameserver: ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
-  nameserver: ["https://cloudflare-dns.com/dns-query", "https://dns.google/dns-query"]
-  direct-nameserver: ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
+  fake-ip-filter:
+    - rule-set,Lan,real-ip
+    - rule-set,iOS_PUSH(DOMAIN),real-ip
+    - domain,dns.alidns.com,real-ip
+    - domain,doh.pub,real-ip
+    - domain,ads2301.asuscomm.com,real-ip
+    - geosite,apple,real-ip
+  default-nameserver:
+    - 223.5.5.5
+    - 119.29.29.29
+  proxy-server-nameserver:
+    - https://dns.alidns.com/dns-query
+    - https://doh.pub/dns-query
+  nameserver:
+    - https://cloudflare-dns.com/dns-query
+    - https://dns.google/dns-query
+  direct-nameserver:
+    - https://dns.alidns.com/dns-query
+    - https://doh.pub/dns-query
   direct-nameserver-follow-policy: true
 # DNS分流
   nameserver-policy:
-    "dns.alidns.com": ["223.5.5.5", "2400:3200::1"]
-    "doh.pub": ["119.29.29.29", "2402:4e00::"]
-    "rule-set:Lan": ["system"]
-    "rule-set:iOS_PUSH(DOMAIN)": ["223.5.5.5", "2400:3200::1", "119.29.29.29", "2402:4e00::"]
-    "geosite:apple": ["223.5.5.5", "2400:3200::1", "119.29.29.29", "2402:4e00::"]
-    "geosite:tencent": ["223.5.5.5", "2400:3200::1"]
-    "geosite:alibaba": ["119.29.29.29", "2402:4e00::"]
-    "geosite:bytedance": ["180.184.1.1"]
-    "rule-set:MY_DIRECT": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
-    "rule-set:CN_DOMAIN": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
-    #"geosite:cn": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"]
+    dns.alidns.com:
+      - 223.5.5.5
+      - 2400:3200::1
+    doh.pub:
+      - 119.29.29.29
+      - 2402:4e00::
+    rule-set:Lan:
+      - system
+    rule-set:iOS_PUSH(DOMAIN):
+      - 223.5.5.5
+      - 2400:3200::1
+      - 119.29.29.29
+      - 2402:4e00::
+    geosite:apple:
+      - 223.5.5.5
+      - 2400:3200::1
+      - 119.29.29.29
+      - 2402:4e00::
+    geosite:tencent:
+      - 223.5.5.5
+      - 2400:3200::1
+    geosite:alibaba:
+      - 119.29.29.29
+      - 2402:4e00::
+    geosite:bytedance:
+      - 180.184.1.1
+    rule-set:MY_DIRECT:
+      - https://dns.alidns.com/dns-query
+      - https://doh.pub/dns-query
+    rule-set:CN_DOMAIN:
+      - https://dns.alidns.com/dns-query
+      - https://doh.pub/dns-query
+    #geosite:cn:
+    #  - https://dns.alidns.com/dns-query
+    #  - https://doh.pub/dns-query
 # 嗅探配置
 sniffer:
   enable: true
