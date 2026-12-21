@@ -77,21 +77,13 @@ dns:
     rule-set:Lan:
       - system
     rule-set:iOS_PUSH(DOMAIN):
-      - 223.5.5.5
-      - "2400:3200::1"
-      - 119.29.29.29
-      - "2402:4e00::"
+      - system
     geosite:apple:
-      - 223.5.5.5
-      - "2400:3200::1"
-      - 119.29.29.29
-      - "2402:4e00::"
+      - system
     geosite:tencent:
-      - 223.5.5.5
-      - "2400:3200::1"
+      - https://doh.pub/dns-query
     geosite:alibaba:
-      - 119.29.29.29
-      - "2402:4e00::"
+      - https://dns.alidns.com/dns-query
     geosite:bytedance:
       - 180.184.1.1
     rule-set:MY_DIRECT:
@@ -103,6 +95,9 @@ dns:
     #geosite:cn:
     #  - https://dns.alidns.com/dns-query
     #  - https://doh.pub/dns-query
+    rule-set,GLOBAL_DOMAIN:
+      - https://cloudflare-dns.com/dns-query
+      - https://dns.google/dns-query
 # 嗅探配置
 sniffer:
   enable: true
