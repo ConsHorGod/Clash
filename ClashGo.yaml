@@ -125,14 +125,14 @@ proxy-groups:
   lazy: false
   hidden: false
   type: select
-  url: https://www.gstatic.com/generate_204
+  url: http://cp.cloudflare.com/generate_204
   proxies: [主機場(HK), 主機場©(HK), 副機場(HK), 其它機場(HK), 主機場(JP), 副機場(JP), 其它節點, 急救機場, DIRECT]
 - name: 系統通知
   icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/Final.png
   lazy: false
   hidden: false
   type: fallback
-  url: https://www.gstatic.com/generate_204
+  url: http://cp.cloudflare.com/generate_204
   proxies: [國際互聯, DIRECT]
 - name: 系統更新
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Puzzle.png
@@ -147,7 +147,7 @@ proxy-groups:
   lazy: false
   hidden: false
   type: select
-  url: https://www.gstatic.com/generate_204
+  url: http://cp.cloudflare.com/generate_204
   proxies: [主機場(HK), 主機場(HK直連), 主機場©(HK), 副機場(HK), 其它機場(HK)]
 - name: 國際抖音
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TikTok.png
@@ -155,7 +155,7 @@ proxy-groups:
   lazy: false
   hidden: false
   type: select
-  url: https://www.gstatic.com/generate_204
+  url: http://cp.cloudflare.com/generate_204
   proxies: [主機場(JP), 主機場©(JP), 副機場(JP), 主機場(US), 主機場©(US), 副機場(US)]
 - name: HBOMAX
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/HBO_Max.png
@@ -163,7 +163,7 @@ proxy-groups:
   lazy: false
   hidden: false
   type: select
-  url: https://www.gstatic.com/generate_204
+  url: http://cp.cloudflare.com/generate_204
   proxies: [主機場(HK), 主機場©(HK), 副機場(HK), 其它機場(HK)]
 - name: 人工智能
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Bot.png
@@ -171,7 +171,7 @@ proxy-groups:
   lazy: false
   hidden: false
   type: select
-  url: https://www.gstatic.com/generate_204
+  url: http://cp.cloudflare.com/generate_204
   proxies: [主機場(JP),主機場©(JP), 副機場(JP), 主機場(US), 主機場©(US), 副機場(US)]
 - name: 廣告攔截
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/AdBlack.png
@@ -184,7 +184,7 @@ proxy-groups:
   lazy: false
   hidden: false
   type: select
-  url: https://www.gstatic.com/generate_204
+  url: http://cp.cloudflare.com/generate_204
   filter: ^(?!.*(US 0|JP 0|TW 0|过期|客户端|推荐|官网|失联|发布|流量|剩余|群|套餐|客服|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|香港|HK|Hong|川日|东京|大阪|泉日|埼玉|Japan|日本|JP)).*$
   use: [主機場, 主機場©, 副機場, 其它機場]
 - name: 主機場(HK)
@@ -193,7 +193,7 @@ proxy-groups:
   lazy: false
   hidden: true
   type: url-test
-  url: https://www.gstatic.com/generate_204
+  url: http://cp.cloudflare.com/generate_204
   filter: 香港
   use: [主機場]
 - name: 主機場©(HK)
@@ -202,7 +202,7 @@ proxy-groups:
   lazy: false
   hidden: true
   type: url-test
-  url: https://www.gstatic.com/generate_204
+  url: http://cp.cloudflare.com/generate_204
   filter: 香港
   use: [主機場©]
 - name: 主機場(HK直連)
@@ -211,7 +211,7 @@ proxy-groups:
   lazy: false
   hidden: true
   type: url-test
-  url: https://www.gstatic.com/generate_204
+  url: http://cp.cloudflare.com/generate_204
   filter: ^(?!.*?香港).*HK
   use: [主機場]
 - name: 副機場(HK)
@@ -220,7 +220,7 @@ proxy-groups:
   lazy: false
   hidden: true
   type: url-test
-  url: https://www.gstatic.com/generate_204
+  url: http://cp.cloudflare.com/generate_204
   filter: 香港|HK
   use: [副機場]
 - name: 主機場(JP)
@@ -229,7 +229,7 @@ proxy-groups:
   lazy: false
   hidden: true
   type: url-test
-  url: https://www.gstatic.com/generate_204
+  url: http://cp.cloudflare.com/generate_204
   filter: 日本
   use: [主機場]
 - name: 主機場©(JP)
@@ -238,7 +238,7 @@ proxy-groups:
   lazy: false
   hidden: true
   type: url-test
-  url: https://www.gstatic.com/generate_204
+  url: http://cp.cloudflare.com/generate_204
   filter: 日本
   use: [主機場©]
 - name: 副機場(JP)
@@ -247,7 +247,7 @@ proxy-groups:
   lazy: false
   hidden: true
   type: url-test
-  url: https://www.gstatic.com/generate_204
+  url: http://cp.cloudflare.com/generate_204
   filter: 日本|JP
   use: [副機場]
 - name: 主機場(US)
@@ -256,7 +256,7 @@ proxy-groups:
   lazy: false
   hidden: true
   type: url-test
-  url: https://www.gstatic.com/generate_204
+  url: http://cp.cloudflare.com/generate_204
   filter: 美国
   use: [主機場]
 - name: 主機場©(US)
@@ -265,7 +265,7 @@ proxy-groups:
   lazy: false
   hidden: true
   type: url-test
-  url: https://www.gstatic.com/generate_204
+  url: http://cp.cloudflare.com/generate_204
   filter: 美国
   use: [主機場©]
 - name: 副機場(US)
@@ -274,7 +274,7 @@ proxy-groups:
   lazy: false
   hidden: true
   type: url-test
-  url: https://www.gstatic.com/generate_204
+  url: http://cp.cloudflare.com/generate_204
   filter: 美国|US
   use: [副機場]
 - name: 其它機場(HK)
@@ -283,7 +283,7 @@ proxy-groups:
   lazy: false
   hidden: false
   type: url-test
-  url: https://www.gstatic.com/generate_204
+  url: http://cp.cloudflare.com/generate_204
   filter: '香港|HK'
   use: [其它機場]
 - name: 急救機場
@@ -292,7 +292,7 @@ proxy-groups:
   lazy: false
   hidden: false
   type: url-test
-  url: https://www.gstatic.com/generate_204
+  url: http://cp.cloudflare.com/generate_204
   use: [急救機場]
 #>>>>>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<<<<<<<
 #>>>>>>>>>>>>>>>>>>>>>機場訂閱<<<<<<<<<<<<<<<<<<<<
@@ -305,7 +305,7 @@ proxy-providers:
     interval: 86400
     health-check:
       enable: true
-      url: https://www.gstatic.com/generate_204
+      url: http://cp.cloudflare.com/generate_204
       interval: 600
   主機場©:
     type: http
@@ -315,7 +315,7 @@ proxy-providers:
     interval: 86400
     health-check:
       enable: true
-      url: https://www.gstatic.com/generate_204
+      url: http://cp.cloudflare.com/generate_204
       interval: 600
   副機場:
     type: http
@@ -325,7 +325,7 @@ proxy-providers:
     interval: 86400
     health-check:
       enable: true
-      url: https://www.gstatic.com/generate_204
+      url: http://cp.cloudflare.com/generate_204
       interval: 600
   急救機場:
     type: http
@@ -335,7 +335,7 @@ proxy-providers:
     interval: 86400
     health-check:
       enable: true
-      url: https://www.gstatic.com/generate_204
+      url: http://cp.cloudflare.com/generate_204
       interval: 600
   其它機場:
     type: http
@@ -345,7 +345,7 @@ proxy-providers:
     interval: 86400
     health-check:
       enable: true
-      url: https://www.gstatic.com/generate_204
+      url: http://cp.cloudflare.com/generate_204
       interval: 600
 #>>>>>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<<<<<<<
 #>>>>>>>>>>>>>>>>>>>>>規則模板<<<<<<<<<<<<<<<<<<<<
