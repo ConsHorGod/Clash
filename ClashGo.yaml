@@ -133,7 +133,7 @@ proxy-groups:
   hidden: false
   type: fallback
   url: http://cp.cloudflare.com/generate_204
-  proxies: [國際互聯, DIRECT]
+  proxies: [主機場(HK), 副機場(HK), DIRECT, 主機場©(HK)]
 - name: 系統更新
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Puzzle.png
   tfo: true
