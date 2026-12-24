@@ -26,12 +26,12 @@ tun:
   enable: true
   stack: MIPS
   strict-route: true
-  dns-hijack: ["any:53", "tcp://any:53"]
+  dns-hijack: ['any:53', 'tcp://any:53']
   mtu: 1500
   auto-route: true
   auto-redirect: false
   auto-detect-interface: true
-  loopback-address: ["127.0.0.1", "::1"]
+  loopback-address: ['127.0.0.1', '::1']
 # DNS設置
 dns:
   enable: true
@@ -55,52 +55,52 @@ dns:
     - 'rule-set,iOS_OTA,real-ip'
     - 'geosite,apple,real-ip'
   default-nameserver:
-    - 223.5.5.5
-    - 119.29.29.29
+    - '223.5.5.5'
+    - '119.29.29.29'
   proxy-server-nameserver:
-    - https://dns.alidns.com/dns-query
-    - https://doh.pub/dns-query
+    - 'https://dns.alidns.com/dns-query'
+    - 'https://doh.pub/dns-query'
   nameserver:
-    - https://cloudflare-dns.com/dns-query
-    - https://dns.google/dns-query
+    - 'https://cloudflare-dns.com/dns-query'
+    - 'https://dns.google/dns-query'
   direct-nameserver:
-    - https://dns.alidns.com/dns-query
-    - https://doh.pub/dns-query
+    - 'https://dns.alidns.com/dns-query'
+    - 'https://doh.pub/dns-query'
   direct-nameserver-follow-policy: true
 # DNS分流
   nameserver-policy:
     dns.alidns.com:
-      - 223.5.5.5
-      - "2400:3200::1"
+      - '223.5.5.5'
+      - '2400:3200::1'
     doh.pub:
-      - 119.29.29.29
-      - "2402:4e00::"
+      - '119.29.29.29'
+      - '2402:4e00::'
     rule-set:Lan:
-      - system
+      - 'system'
     rule-set:iOS_PUSH:
-      - system
+      - 'system'
     rule-set:iOS_OTA:
-      - system
+      - 'system'
     geosite:apple:
-      - system
+      - 'system'
     geosite:tencent:
-      - https://doh.pub/dns-query
+      - 'https://doh.pub/dns-query'
     geosite:alibaba:
-      - https://dns.alidns.com/dns-query
+      - 'https://dns.alidns.com/dns-query'
     geosite:bytedance:
-      - 180.184.1.1
+      - '180.184.1.1'
     rule-set:MY_DIRECT:
-      - https://dns.alidns.com/dns-query
-      - https://doh.pub/dns-query
+      - 'https://dns.alidns.com/dns-query'
+      - 'https://doh.pub/dns-query'
     rule-set:CN_DOMAIN:
-      - https://dns.alidns.com/dns-query
-      - https://doh.pub/dns-query
+      - 'https://dns.alidns.com/dns-query'
+      - 'https://doh.pub/dns-query'
     #geosite:cn:
-    #  - https://dns.alidns.com/dns-query
-    #  - https://doh.pub/dns-query
+    #  - 'https://dns.alidns.com/dns-query'
+    #  - 'https://doh.pub/dns-query'
     rule-set,GLOBAL_DOMAIN:
-      - https://cloudflare-dns.com/dns-query
-      - https://dns.google/dns-query
+      - 'https://cloudflare-dns.com/dns-query'
+      - 'https://dns.google/dns-query'
 # 嗅探配置
 sniffer:
   enable: true
@@ -416,23 +416,23 @@ rules:
   - DOMAIN,doh.pub,DIRECT
   - DOMAIN,dns.google,國際互聯
   - DOMAIN,cloudflare-dns.com,國際互聯
-  - RULE-SET,Lan,DIRECT
+  - RULE-SET,Lan,DIRECT,no-resolve
   - RULE-SET,Lan_IP,DIRECT,no-resolve
-  - RULE-SET,iOS_PUSH,系統通知
-  - RULE-SET,iOS_OTA,系統更新
+  - RULE-SET,iOS_PUSH,系統通知,no-resolve
+  - RULE-SET,iOS_OTA,系統更新,no-resolve
   - RULE-SET,MY_REJECT,REJECT-DROP,no-resolve
   - RULE-SET,AD_Block,廣告攔截,no-resolve
-  - GEOSITE,apple,DIRECT
-  - RULE-SET,MY_DIRECT,DIRECT
+  - GEOSITE,apple,DIRECT,no-resolve
+  - RULE-SET,MY_DIRECT,DIRECT,no-resolve
   - RULE-SET,CN_IP,DIRECT,no-resolve
-  - RULE-SET,CN_DOMAIN,DIRECT
-  - RULE-SET,MY_PROXY,國際互聯
-  - RULE-SET,AI,人工智能
-  - RULE-SET,TikTok,國際抖音
-  - GEOSITE,telegram,飛機電報
+  - RULE-SET,CN_DOMAIN,DIRECT,no-resolve
+  - RULE-SET,MY_PROXY,國際互聯,no-resolve
+  - RULE-SET,AI,人工智能,no-resolve
+  - RULE-SET,TikTok,國際抖音,no-resolve
+  - GEOSITE,telegram,飛機電報,no-resolve
   - GEOIP,TELEGRAM,飛機電報,no-resolve
-  - GEOSITE,hbo,HBOMAX
-  - RULE-SET,GLOBAL_DOMAIN,國際互聯
+  - GEOSITE,hbo,HBOMAX,no-resolve
+  - RULE-SET,GLOBAL_DOMAIN,國際互聯,no-resolve
   - RULE-SET,GLOBAL_IP,國際互聯,no-resolve
   - RULE-SET,CN_ASN,DIRECT
   #- NOT,((OR,((DST-PORT,80),(DST-PORT,443)))),DIRECT
