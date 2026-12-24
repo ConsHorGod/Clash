@@ -125,15 +125,13 @@ proxy-groups:
   lazy: false
   hidden: false
   type: select
-  url: http://cp.cloudflare.com/generate_204
   proxies: [主機場(HK), 主機場©(HK), 副機場(HK), 其它機場(HK), 主機場(JP), 副機場(JP), 其它節點, 急救機場, DIRECT]
 - name: 系統通知
   icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/Final.png
   lazy: false
   hidden: false
   type: fallback
-  url: http://cp.cloudflare.com/generate_204
-  proxies: [主機場(HK), 副機場(HK), DIRECT, 主機場©(HK)]
+  proxies: [國際互聯, DIRECT]
 - name: 系統更新
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Puzzle.png
   tfo: true
@@ -147,7 +145,6 @@ proxy-groups:
   lazy: false
   hidden: false
   type: select
-  url: http://cp.cloudflare.com/generate_204
   proxies: [主機場(HK), 主機場(HK直連), 主機場©(HK), 副機場(HK), 其它機場(HK)]
 - name: 國際抖音
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TikTok.png
@@ -155,7 +152,6 @@ proxy-groups:
   lazy: false
   hidden: false
   type: select
-  url: http://cp.cloudflare.com/generate_204
   proxies: [主機場(JP), 主機場©(JP), 副機場(JP), 主機場(US), 主機場©(US), 副機場(US)]
 - name: HBOMAX
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/HBO_Max.png
@@ -163,7 +159,6 @@ proxy-groups:
   lazy: false
   hidden: false
   type: select
-  url: http://cp.cloudflare.com/generate_204
   proxies: [主機場(HK), 主機場©(HK), 副機場(HK), 其它機場(HK)]
 - name: 人工智能
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Bot.png
@@ -171,7 +166,6 @@ proxy-groups:
   lazy: false
   hidden: false
   type: select
-  url: http://cp.cloudflare.com/generate_204
   proxies: [主機場(JP),主機場©(JP), 副機場(JP), 主機場(US), 主機場©(US), 副機場(US)]
 - name: 廣告攔截
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/AdBlack.png
@@ -184,7 +178,6 @@ proxy-groups:
   lazy: false
   hidden: false
   type: select
-  url: http://cp.cloudflare.com/generate_204
   filter: ^(?!.*(US 0|JP 0|TW 0|过期|客户端|推荐|官网|失联|发布|流量|剩余|群|套餐|客服|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|香港|HK|Hong|川日|东京|大阪|泉日|埼玉|Japan|日本|JP)).*$
   use: [主機場, 主機場©, 副機場, 其它機場]
 - name: 主機場(HK)
@@ -389,12 +382,9 @@ rule-providers:
   iOS_OTA:
     <<: *classical
     url: https://raw.githubusercontent.com/ConsHorGod/MY_RULE/main/RULESET/iOS_OTA.yaml
-  iOS_PUSH(DOMAIN):
+  iOS_PUSH:
     <<: *classical
-    url: https://raw.githubusercontent.com/ConsHorGod/MY_RULE/main/RULESET/iOS_PUSH(DOMAIN).yaml
-  iOS_PUSH(IP):
-    <<: *classical
-    url: https://raw.githubusercontent.com/ConsHorGod/MY_RULE/main/RULESET/iOS_PUSH(IP).yaml
+    url: https://raw.githubusercontent.com/ConsHorGod/Clash/refs/heads/main/RULESET/iOS_PUSH.yaml
   CN_ASN:
     <<: *classical
     url: https://raw.githubusercontent.com/ConsHorGod/MY_RULE/main/RULESET/China_ASN.yaml
@@ -425,8 +415,7 @@ rules:
   - DOMAIN,cloudflare-dns.com,國際互聯
   - RULE-SET,Lan,DIRECT
   - RULE-SET,Lan_IP,DIRECT,no-resolve
-  - RULE-SET,iOS_PUSH(DOMAIN),國際互聯
-  - RULE-SET,iOS_PUSH(IP),國際互聯,no-resolve
+  - RULE-SET,iOS_PUSH,系統通知
   - RULE-SET,iOS_OTA,系統更新
   - RULE-SET,MY_REJECT,REJECT-DROP,no-resolve
   - RULE-SET,AD_Block,廣告攔截,no-resolve
