@@ -441,8 +441,8 @@ rules:
   - GEOSITE,telegram,飛機電報,no-resolve
   - GEOIP,TELEGRAM,飛機電報,no-resolve
   - GEOSITE,hbo,HBOMAX,no-resolve
-  #- RULE-SET,GLOBAL_DOMAIN,國際互聯,no-resolve
-  #- RULE-SET,GLOBAL_IP,國際互聯,no-resolve
+  - RULE-SET,GLOBAL_DOMAIN,國際互聯,no-resolve
+  - RULE-SET,GLOBAL_IP,國際互聯,no-resolve
   - RULE-SET,CN_ASN,DIRECT
   #- NOT,((OR,((DST-PORT,80),(DST-PORT,443)))),DIRECT
   - MATCH,國際互聯,dns-failed
