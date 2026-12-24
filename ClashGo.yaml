@@ -48,7 +48,7 @@ dns:
   fake-ip-filter-mode: rule
   fake-ip-filter:
     - rule-set,Lan,real-ip
-    - rule-set,iOS_PUSH(DOMAIN),real-ip
+    - rule-set,iOS_PUSH,real-ip
     - domain,dns.alidns.com,real-ip
     - domain,doh.pub,real-ip
     - domain,ads2301.asuscomm.com,real-ip
@@ -76,7 +76,9 @@ dns:
       - "2402:4e00::"
     rule-set:Lan:
       - system
-    rule-set:iOS_PUSH(DOMAIN):
+    rule-set:iOS_PUSH:
+      - system
+    rule-set:iOS_OTA:
       - system
     geosite:apple:
       - system
