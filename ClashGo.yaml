@@ -3,7 +3,7 @@ allow-lan: true
 log-level: silent
 bind-address: '*'
 find-process-mode: 'always'
-keep-alive-interval: 300
+keep-alive-interval: 15
 keep-alive-idle: 30
 external-controller: 127.0.0.1:9990
 unified-delay: true
@@ -133,7 +133,7 @@ proxy-groups:
   lazy: false
   hidden: false
   type: select
-  proxies: [國際互聯, DIRECT]
+  proxies: [DIRECT, 國際互聯]
 - name: 系統更新
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Puzzle.png
   tfo: true
