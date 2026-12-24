@@ -1,10 +1,10 @@
 mixed-port: 7890
 allow-lan: true
-log-level: silent
+log-level: warning
 bind-address: '*'
 find-process-mode: 'always'
 keep-alive-interval: 15
-keep-alive-idle: 30
+keep-alive-idle: 15
 external-controller: 127.0.0.1:9990
 unified-delay: true
 tcp-concurrent: true
