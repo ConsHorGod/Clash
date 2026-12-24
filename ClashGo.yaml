@@ -188,7 +188,7 @@ proxy-groups:
   lazy: false
   hidden: true
   type: url-test
-  url: http://cp.cloudflare.com/generate_204
+  url: https://cp.cloudflare.com/generate_204
   filter: 香港
   use: [主機場]
 - name: 主機場©(HK)
@@ -197,7 +197,7 @@ proxy-groups:
   lazy: false
   hidden: true
   type: url-test
-  url: http://cp.cloudflare.com/generate_204
+  url: https://cp.cloudflare.com/generate_204
   filter: 香港
   use: [主機場©]
 - name: 主機場(HK直連)
@@ -206,7 +206,7 @@ proxy-groups:
   lazy: false
   hidden: true
   type: url-test
-  url: http://cp.cloudflare.com/generate_204
+  url: https://cp.cloudflare.com/generate_204
   filter: ^(?!.*?香港).*HK
   use: [主機場]
 - name: 副機場(HK)
@@ -215,7 +215,7 @@ proxy-groups:
   lazy: false
   hidden: true
   type: url-test
-  url: http://cp.cloudflare.com/generate_204
+  url: https://cp.cloudflare.com/generate_204
   filter: 香港|HK
   use: [副機場]
 - name: 主機場(JP)
@@ -224,7 +224,7 @@ proxy-groups:
   lazy: false
   hidden: true
   type: url-test
-  url: http://cp.cloudflare.com/generate_204
+  url: https://cp.cloudflare.com/generate_204
   filter: 日本
   use: [主機場]
 - name: 主機場©(JP)
@@ -233,7 +233,7 @@ proxy-groups:
   lazy: false
   hidden: true
   type: url-test
-  url: http://cp.cloudflare.com/generate_204
+  url: https://cp.cloudflare.com/generate_204
   filter: 日本
   use: [主機場©]
 - name: 副機場(JP)
@@ -242,7 +242,7 @@ proxy-groups:
   lazy: false
   hidden: true
   type: url-test
-  url: http://cp.cloudflare.com/generate_204
+  url: https://cp.cloudflare.com/generate_204
   filter: 日本|JP
   use: [副機場]
 - name: 主機場(US)
@@ -251,7 +251,7 @@ proxy-groups:
   lazy: false
   hidden: true
   type: url-test
-  url: http://cp.cloudflare.com/generate_204
+  url: https://cp.cloudflare.com/generate_204
   filter: 美国
   use: [主機場]
 - name: 主機場©(US)
@@ -260,7 +260,7 @@ proxy-groups:
   lazy: false
   hidden: true
   type: url-test
-  url: http://cp.cloudflare.com/generate_204
+  url: https://cp.cloudflare.com/generate_204
   filter: 美国
   use: [主機場©]
 - name: 副機場(US)
@@ -269,7 +269,7 @@ proxy-groups:
   lazy: false
   hidden: true
   type: url-test
-  url: http://cp.cloudflare.com/generate_204
+  url: https://cp.cloudflare.com/generate_204
   filter: 美国|US
   use: [副機場]
 - name: 其它機場(HK)
@@ -278,7 +278,7 @@ proxy-groups:
   lazy: false
   hidden: false
   type: url-test
-  url: http://cp.cloudflare.com/generate_204
+  url: https://cp.cloudflare.com/generate_204
   filter: '香港|HK'
   use: [其它機場]
 - name: 急救機場
@@ -287,7 +287,7 @@ proxy-groups:
   lazy: false
   hidden: false
   type: url-test
-  url: http://cp.cloudflare.com/generate_204
+  url: https://cp.cloudflare.com/generate_204
   use: [急救機場]
 #>>>>>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<<<<<<<
 #>>>>>>>>>>>>>>>>>>>>>機場訂閱<<<<<<<<<<<<<<<<<<<<
@@ -300,7 +300,7 @@ proxy-providers:
     interval: 86400
     health-check:
       enable: true
-      url: http://cp.cloudflare.com/generate_204
+      url: https://cp.cloudflare.com/generate_204
       interval: 600
   主機場©:
     type: http
@@ -310,7 +310,7 @@ proxy-providers:
     interval: 86400
     health-check:
       enable: true
-      url: http://cp.cloudflare.com/generate_204
+      url: https://cp.cloudflare.com/generate_204
       interval: 600
   副機場:
     type: http
@@ -320,7 +320,7 @@ proxy-providers:
     interval: 86400
     health-check:
       enable: true
-      url: http://cp.cloudflare.com/generate_204
+      url: https://cp.cloudflare.com/generate_204
       interval: 600
   急救機場:
     type: http
@@ -330,7 +330,7 @@ proxy-providers:
     interval: 86400
     health-check:
       enable: true
-      url: http://cp.cloudflare.com/generate_204
+      url: https://cp.cloudflare.com/generate_204
       interval: 600
   其它機場:
     type: http
@@ -340,7 +340,7 @@ proxy-providers:
     interval: 86400
     health-check:
       enable: true
-      url: http://cp.cloudflare.com/generate_204
+      url: https://cp.cloudflare.com/generate_204
       interval: 600
 #>>>>>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<<<<<<<
 #>>>>>>>>>>>>>>>>>>>>>規則模板<<<<<<<<<<<<<<<<<<<<
