@@ -52,6 +52,7 @@ dns:
     - 'domain,doh.pub,real-ip'
     - 'domain,ads2301.asuscomm.com,real-ip'
     - 'rule-set,iOS_PUSH,real-ip'
+    - 'rule-set,iOS_OTA,real-ip'
     - 'geosite,apple,real-ip'
   default-nameserver:
     - 223.5.5.5
