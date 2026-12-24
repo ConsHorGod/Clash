@@ -61,7 +61,7 @@ dns:
     - 'rule-set,TikTok,fake-ip'
     - 'geosite,telegram,fake-ip'
     - 'geosite,hbo,fake-ip'
-    #- 'rule-set,GLOBAL_DOMAIN,fake-ip'
+    - 'rule-set,GLOBAL_DOMAIN,fake-ip'
     - 'MATCH,fake-ip'
   default-nameserver:
     - '223.5.5.5'
