@@ -132,8 +132,8 @@ proxy-groups:
   icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/Final.png
   lazy: false
   hidden: false
-  type: fallback
-  proxies: [國際互聯, DIRECT]
+  type: select
+  proxies: [DIRECT, 國際互聯]
 - name: 系統更新
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Puzzle.png
   tfo: true
