@@ -133,7 +133,7 @@ proxy-groups:
   lazy: false
   hidden: false
   type: select
-  proxies: [DIRECT, 國際互聯]
+  proxies: [國際互聯, DIRECT]
 - name: 系統更新
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Puzzle.png
   tfo: true
