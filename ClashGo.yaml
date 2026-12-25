@@ -47,7 +47,7 @@ dns:
   fake-ip-range6: fdfe:dcba:9876::1/64
   fake-ip-filter-mode: rule
   fake-ip-filter:
-    - 'RULE-SET,Lan,real-ip'
+    - 'RULE-SET,Private,real-ip'
     - 'DOMAIN,dns.alidns.com,real-ip'
     - 'DOMAIN,doh.pub,real-ip'
     - 'DOMAIN,ads2301.asuscomm.com,real-ip'
@@ -85,7 +85,7 @@ dns:
     doh.pub:
       - '119.29.29.29'
       - '2402:4e00::'
-    RULE-SET:Lan:
+    RULE-SET:Private:
       - 'system'
     RULE-SET:iOS_PUSH:
       - 'system'
