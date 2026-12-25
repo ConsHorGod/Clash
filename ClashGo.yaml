@@ -364,7 +364,7 @@ rule-anchor:
   domain: &domain
     type: http
     interval: 21600
-    behavior: DOMAIN
+    behavior: domain
     format: mrs
   ipcidr: &ipcidr
     type: http
