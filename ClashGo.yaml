@@ -13,7 +13,7 @@ geodata-mode: true
 geo-auto-update: true
 geox-url:
   geoip: https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geoip.dat
-  geosite: https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geosite.dat
+  GEOSITE: https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/GEOSITE.dat
   mmdb: https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/country.mmdb
   asn: https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/GeoLite2-ASN.mmdb
 profile:
@@ -47,22 +47,22 @@ dns:
   fake-ip-range6: fdfe:dcba:9876::1/64
   fake-ip-filter-mode: rule
   fake-ip-filter:
-    - 'rule-set,Lan,real-ip'
-    - 'domain,dns.alidns.com,real-ip'
-    - 'domain,doh.pub,real-ip'
-    - 'domain,ads2301.asuscomm.com,real-ip'
-    - 'rule-set,iOS_PUSH,real-ip'
-    - 'rule-set,iOS_OTA,real-ip'
-    - 'geosite,apple,real-ip'
-    - 'rule-set,MY_DIRECT,fake-ip'
-    - 'rule-set,CN_DOMAIN,fake-ip'
-    - 'domain-suffix,xmrthnode.com,fake-ip'
-    - 'rule-set,MY_PROXY,fake-ip'
-    - 'rule-set,AI,fake-ip'
-    - 'rule-set,TikTok,fake-ip'
-    - 'geosite,telegram,fake-ip'
-    - 'geosite,hbo,fake-ip'
-    - 'rule-set,GLOBAL_DOMAIN,fake-ip'
+    - 'RULE-SET,Lan,real-ip'
+    - 'DOMAIN,dns.alidns.com,real-ip'
+    - 'DOMAIN,doh.pub,real-ip'
+    - 'DOMAIN,ads2301.asuscomm.com,real-ip'
+    - 'RULE-SET,iOS_PUSH,real-ip'
+    - 'RULE-SET,iOS_OTA,real-ip'
+    - 'GEOSITE,apple,real-ip'
+    - 'RULE-SET,MY_DIRECT,fake-ip'
+    - 'RULE-SET,CN_DOMAIN,fake-ip'
+    - 'DOMAIN-SUFFIX,xmrthnode.com,fake-ip'
+    - 'RULE-SET,MY_PROXY,fake-ip'
+    - 'RULE-SET,AI,fake-ip'
+    - 'RULE-SET,TikTok,fake-ip'
+    - 'GEOSITE,telegram,fake-ip'
+    - 'GEOSITE,hbo,fake-ip'
+    #- 'RULE-SET,GLOBAL_DOMAIN,fake-ip'
     - 'MATCH,fake-ip'
   default-nameserver:
     - '223.5.5.5'
@@ -85,30 +85,30 @@ dns:
     doh.pub:
       - '119.29.29.29'
       - '2402:4e00::'
-    rule-set:Lan:
+    RULE-SET:Lan:
       - 'system'
-    rule-set:iOS_PUSH:
+    RULE-SET:iOS_PUSH:
       - 'system'
-    rule-set:iOS_OTA:
+    RULE-SET:iOS_OTA:
       - 'system'
-    geosite:apple:
+    GEOSITE:apple:
       - 'system'
-    geosite:tencent:
+    GEOSITE:tencent:
       - 'https://doh.pub/dns-query'
-    geosite:alibaba:
+    GEOSITE:alibaba:
       - 'https://dns.alidns.com/dns-query'
-    geosite:bytedance:
+    GEOSITE:bytedance:
       - '180.184.1.1'
-    rule-set:MY_DIRECT:
+    RULE-SET:MY_DIRECT:
       - 'https://dns.alidns.com/dns-query'
       - 'https://doh.pub/dns-query'
-    rule-set:CN_DOMAIN:
+    RULE-SET:CN_DOMAIN:
       - 'https://dns.alidns.com/dns-query'
       - 'https://doh.pub/dns-query'
-    #geosite:cn:
+    #GEOSITE:cn:
     #  - 'https://dns.alidns.com/dns-query'
     #  - 'https://doh.pub/dns-query'
-    rule-set,GLOBAL_DOMAIN:
+    RULE-SET,GLOBAL_DOMAIN:
       - 'https://cloudflare-dns.com/dns-query'
       - 'https://dns.google/dns-query'
 # 嗅探配置
@@ -123,9 +123,9 @@ sniffer:
       ports: [443, 8443]
     QUIC:
       ports: [443, 8443]
-  skip-domain: ["Mijia Cloud", "+.mi.com", "+.xiaomi.com", "+.miui.com", "+.push.apple.com"]
-  skip-src-address: ["192.168.0.0/24", "192.168.1.0/24", "192.168.50.0/24"]
-  skip-dst-address: ["91.105.192.0/23", "91.108.4.0/22", "91.108.8.0/21", "91.108.16.0/21", "91.108.56.0/22", "95.161.64.0/20", "149.154.160.0/20", "185.76.151.0/24", "2001:67c:4e8::/48", "2001:b28:f23c::/47", "2001:b28:f23f::/48", "2a0a:f280:203::/48"]
+  skip-DOMAIN: ['Mijia Cloud', '+.mi.com', '+.xiaomi.com', '+.miui.com', '+.push.apple.com']
+  skip-src-address: ['192.168.0.0/24', '192.168.1.0/24', '192.168.50.0/24']
+  skip-dst-address: ['91.105.192.0/23', '91.108.4.0/22', '91.108.8.0/21', '91.108.16.0/21', '91.108.56.0/22', '95.161.64.0/20', '149.154.160.0/20', '185.76.151.0/24', '2001:67c:4e8::/48', '2001:b28:f23c::/47', '2001:b28:f23f::/48', '2a0a:f280:203::/48']
 #>>>>>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<<<<<<<
 #>>>>>>>>>>>>>>>>>>>>>代理節點<<<<<<<<<<<<<<<<<<<<
 proxies:
@@ -199,7 +199,7 @@ proxy-groups:
   lazy: false
   hidden: true
   type: url-test
-  url: http://cp.cloudflare.com/generate_204
+  url: https://cp.cloudflare.com/generate_204
   filter: 香港
   use: [主機場]
 - name: 主機場©(HK)
@@ -208,7 +208,7 @@ proxy-groups:
   lazy: false
   hidden: true
   type: url-test
-  url: http://cp.cloudflare.com/generate_204
+  url: https://cp.cloudflare.com/generate_204
   filter: 香港
   use: [主機場©]
 - name: 主機場(HK直連)
@@ -217,7 +217,7 @@ proxy-groups:
   lazy: false
   hidden: true
   type: url-test
-  url: http://cp.cloudflare.com/generate_204
+  url: https://cp.cloudflare.com/generate_204
   filter: ^(?!.*?香港).*HK
   use: [主機場]
 - name: 副機場(HK)
@@ -226,7 +226,7 @@ proxy-groups:
   lazy: false
   hidden: true
   type: url-test
-  url: http://cp.cloudflare.com/generate_204
+  url: https://cp.cloudflare.com/generate_204
   filter: 香港|HK
   use: [副機場]
 - name: 主機場(JP)
@@ -235,7 +235,7 @@ proxy-groups:
   lazy: false
   hidden: true
   type: url-test
-  url: http://cp.cloudflare.com/generate_204
+  url: https://cp.cloudflare.com/generate_204
   filter: 日本
   use: [主機場]
 - name: 主機場©(JP)
@@ -244,7 +244,7 @@ proxy-groups:
   lazy: false
   hidden: true
   type: url-test
-  url: http://cp.cloudflare.com/generate_204
+  url: https://cp.cloudflare.com/generate_204
   filter: 日本
   use: [主機場©]
 - name: 副機場(JP)
@@ -253,7 +253,7 @@ proxy-groups:
   lazy: false
   hidden: true
   type: url-test
-  url: http://cp.cloudflare.com/generate_204
+  url: https://cp.cloudflare.com/generate_204
   filter: 日本|JP
   use: [副機場]
 - name: 主機場(US)
@@ -262,7 +262,7 @@ proxy-groups:
   lazy: false
   hidden: true
   type: url-test
-  url: http://cp.cloudflare.com/generate_204
+  url: https://cp.cloudflare.com/generate_204
   filter: 美国
   use: [主機場]
 - name: 主機場©(US)
@@ -271,7 +271,7 @@ proxy-groups:
   lazy: false
   hidden: true
   type: url-test
-  url: http://cp.cloudflare.com/generate_204
+  url: https://cp.cloudflare.com/generate_204
   filter: 美国
   use: [主機場©]
 - name: 副機場(US)
@@ -280,7 +280,7 @@ proxy-groups:
   lazy: false
   hidden: true
   type: url-test
-  url: http://cp.cloudflare.com/generate_204
+  url: https://cp.cloudflare.com/generate_204
   filter: 美国|US
   use: [副機場]
 - name: 其它機場(HK)
@@ -289,7 +289,7 @@ proxy-groups:
   lazy: false
   hidden: false
   type: url-test
-  url: http://cp.cloudflare.com/generate_204
+  url: https://cp.cloudflare.com/generate_204
   filter: '香港|HK'
   use: [其它機場]
 - name: 急救機場
@@ -298,7 +298,7 @@ proxy-groups:
   lazy: false
   hidden: false
   type: url-test
-  url: http://cp.cloudflare.com/generate_204
+  url: https://cp.cloudflare.com/generate_204
   use: [急救機場]
 #>>>>>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<<<<<<<
 #>>>>>>>>>>>>>>>>>>>>>機場訂閱<<<<<<<<<<<<<<<<<<<<
@@ -311,7 +311,7 @@ proxy-providers:
     interval: 86400
     health-check:
       enable: true
-      url: http://cp.cloudflare.com/generate_204
+      url: https://cp.cloudflare.com/generate_204
       interval: 600
   主機場©:
     type: http
@@ -321,7 +321,7 @@ proxy-providers:
     interval: 86400
     health-check:
       enable: true
-      url: http://cp.cloudflare.com/generate_204
+      url: https://cp.cloudflare.com/generate_204
       interval: 600
   副機場:
     type: http
@@ -331,7 +331,7 @@ proxy-providers:
     interval: 86400
     health-check:
       enable: true
-      url: http://cp.cloudflare.com/generate_204
+      url: https://cp.cloudflare.com/generate_204
       interval: 600
   急救機場:
     type: http
@@ -341,7 +341,7 @@ proxy-providers:
     interval: 86400
     health-check:
       enable: true
-      url: http://cp.cloudflare.com/generate_204
+      url: https://cp.cloudflare.com/generate_204
       interval: 600
   其它機場:
     type: http
@@ -351,7 +351,7 @@ proxy-providers:
     interval: 86400
     health-check:
       enable: true
-      url: http://cp.cloudflare.com/generate_204
+      url: https://cp.cloudflare.com/generate_204
       interval: 600
 #>>>>>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<<<<<<<
 #>>>>>>>>>>>>>>>>>>>>>規則模板<<<<<<<<<<<<<<<<<<<<
@@ -361,10 +361,10 @@ rule-anchor:
     interval: 21600
     behavior: classical
     format: yaml
-  domain: &domain
+  DOMAIN: &DOMAIN
     type: http
     interval: 21600
-    behavior: domain
+    behavior: DOMAIN
     format: mrs
   ipcidr: &ipcidr
     type: http
@@ -375,11 +375,11 @@ rule-anchor:
 #>>>>>>>>>>>>>>>>>>>>>規則集<<<<<<<<<<<<<<<<<<<<
 rule-providers:
   AD_Block:
-    <<: *domain
+    <<: *DOMAIN
     url: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Clash.mrs
   Lan:
-    <<: *domain
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/private.mrs
+    <<: *DOMAIN
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/GEOSITE/private.mrs
   Lan_IP:
     <<: *ipcidr
     url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/private.mrs
@@ -402,22 +402,22 @@ rule-providers:
     <<: *classical
     url: https://raw.githubusercontent.com/ConsHorGod/MY_RULE/main/RULESET/China_ASN.yaml
   CN_DOMAIN:
-    <<: *domain
-    url: https://raw.githubusercontent.com/ConsHorGod/MY_RULE/main/RULESET/ChinaMax_Domain.mrs
+    <<: *DOMAIN
+    url: https://raw.githubusercontent.com/ConsHorGod/MY_RULE/main/RULESET/ChinaMax_DOMAIN.mrs
   CN_IP:
     <<: *ipcidr
     url: https://raw.githubusercontent.com/ConsHorGod/MY_RULE/main/RULESET/ChinaMax_IP.mrs
   GLOBAL_DOMAIN:
-    <<: *domain
-    url: https://github.com/ConsHorGod/Clash/raw/refs/heads/main/RULESET/Global_Domain.mrs
+    <<: *DOMAIN
+    url: https://github.com/ConsHorGod/Clash/raw/refs/heads/main/RULESET/Global_DOMAIN.mrs
   GLOBAL_IP:
     <<: *ipcidr
     url: https://github.com/ConsHorGod/Clash/raw/refs/heads/main/RULESET/Global_IP.mrs
   AI:
-    <<: *domain
+    <<: *DOMAIN
     url: https://raw.githubusercontent.com/DustinWin/ruleset_geodata/mihomo-ruleset/ai.mrs
   TikTok:
-    <<: *domain
+    <<: *DOMAIN
     url: https://raw.githubusercontent.com/DustinWin/ruleset_geodata/mihomo-ruleset/tiktok.mrs
 #>>>>>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<<<<<<<
 #>>>>>>>>>>>>>>>>>>>>>分流規則<<<<<<<<<<<<<<<<<<<<
@@ -442,8 +442,8 @@ rules:
   - GEOSITE,telegram,飛機電報,no-resolve
   - GEOIP,TELEGRAM,飛機電報,no-resolve
   - GEOSITE,hbo,HBOMAX,no-resolve
-  - RULE-SET,GLOBAL_DOMAIN,國際互聯,no-resolve
-  - RULE-SET,GLOBAL_IP,國際互聯,no-resolve
+  #- RULE-SET,GLOBAL_DOMAIN,國際互聯,no-resolve
+  #- RULE-SET,GLOBAL_IP,國際互聯,no-resolve
   - RULE-SET,CN_ASN,DIRECT
   #- NOT,((OR,((DST-PORT,80),(DST-PORT,443)))),DIRECT
   - MATCH,國際互聯,dns-failed
