@@ -56,7 +56,6 @@ dns:
     - 'GEOSITE,apple,real-ip'
     - 'RULE-SET,MY_DIRECT,fake-ip'
     - 'RULE-SET,CN_DOMAIN,fake-ip'
-    - 'DOMAIN-SUFFIX,xmrthnode.com,fake-ip'
     - 'RULE-SET,MY_PROXY,fake-ip'
     - 'RULE-SET,AI,fake-ip'
     - 'RULE-SET,TikTok,fake-ip'
@@ -377,9 +376,6 @@ rule-providers:
   AD_Block:
     <<: *domain
     url: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Clash.mrs
-  Private:
-    <<: *classical
-    url: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/private.txt
   Lan_IP:
     <<: *ipcidr
     url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/private.mrs
@@ -426,7 +422,6 @@ rules:
   - DOMAIN,doh.pub,DIRECT
   - DOMAIN,dns.google,國際互聯
   - DOMAIN,cloudflare-dns.com,國際互聯
-  - RULE-SET,Private,DIRECT,no-resolve
   - RULE-SET,Lan_IP,DIRECT,no-resolve
   - RULE-SET,iOS_PUSH,系統通知,no-resolve
   - RULE-SET,iOS_OTA,系統更新,no-resolve
