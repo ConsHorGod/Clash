@@ -175,7 +175,7 @@ proxy-groups:
   lazy: false
   hidden: false
   type: select
-  proxies: [主機場(JP),主機場©(JP), 副機場(JP), 主機場(US), 主機場©(US), 副機場(US)]
+  proxies: [主機場(JP),主機場©(JP), 副機場(JP), 主機場(US), 主機場©(US), 副機場(US), 主機場(HK), 主機場©(HK), 副機場(HK)]
 - name: 廣告攔截
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/AdBlack.png
   hidden: false
