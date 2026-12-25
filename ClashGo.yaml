@@ -47,10 +47,6 @@ dns:
   fake-ip-range6: fdfe:dcba:9876::1/64
   fake-ip-filter-mode: rule
   fake-ip-filter:
-    - 'DOMAIN,dns.alidns.com,real-ip'
-    - 'DOMAIN,doh.pub,real-ip'
-    - 'DOMAIN,cloudflare-dns.com,real-ip'
-    - 'DOMAIN,dns.google,real-ip'
     - 'DOMAIN,ads2301.asuscomm.com,real-ip'
     - 'RULE-SET,iOS_PUSH,real-ip'
     - 'RULE-SET,iOS_OTA,real-ip'
