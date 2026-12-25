@@ -47,7 +47,6 @@ dns:
   fake-ip-range6: fdfe:dcba:9876::1/64
   fake-ip-filter-mode: rule
   fake-ip-filter:
-    - 'RULE-SET,Private,real-ip'
     - 'DOMAIN,dns.alidns.com,real-ip'
     - 'DOMAIN,doh.pub,real-ip'
     - 'DOMAIN,ads2301.asuscomm.com,real-ip'
@@ -375,7 +374,7 @@ rule-anchor:
 rule-providers:
   AD_Block:
     <<: *domain
-    url: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Clash.mrs
+    url: https://raw.githubusercontent.com/privacy-protection-tools/anti-ad.github.io/master/docs/mihomo.mrs
   Lan_IP:
     <<: *ipcidr
     url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/private.mrs
