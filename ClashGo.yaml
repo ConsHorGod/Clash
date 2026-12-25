@@ -40,14 +40,19 @@ dns:
   prefer-h3: false
   use-hosts: true
   use-system-hosts: true
-  ipv6: true
+  ipv6: false
   respect-rules: true
   enhanced-mode: fake-ip
   fake-ip-range: 198.18.0.1/16
   fake-ip-range6: fdfe:dcba:9876::1/64
   fake-ip-filter-mode: rule
-  fake-ip-filter:
+  fake-ip-filter: 
+    - 'DOMAIN,dns.alidns.com,real-ip'
+    - 'DOMAIN,doh.pub,real-ip'
+    - 'DOMAIN,cloudflare-dns.com,real-ip'
+    - 'DOMAIN,dns.google,real-ip'
     - 'DOMAIN,ads2301.asuscomm.com,real-ip'
+    - 'DOMAIN,jlxa.wicp.net,real-ip'
     - 'RULE-SET,iOS_PUSH,real-ip'
     - 'RULE-SET,iOS_OTA,real-ip'
     - 'GEOSITE,apple,real-ip'
