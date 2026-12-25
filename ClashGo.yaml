@@ -378,7 +378,7 @@ rule-providers:
     <<: *domain
     url: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Clash.mrs
   Private:
-    <<: *domain
+    <<: *classical
     url: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/private.txt
   Lan_IP:
     <<: *ipcidr
