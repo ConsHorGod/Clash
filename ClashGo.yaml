@@ -361,7 +361,7 @@ rule-anchor:
     interval: 21600
     behavior: classical
     format: yaml
-  DOMAIN: &DOMAIN
+  domain: &domain
     type: http
     interval: 21600
     behavior: DOMAIN
@@ -375,10 +375,10 @@ rule-anchor:
 #>>>>>>>>>>>>>>>>>>>>>規則集<<<<<<<<<<<<<<<<<<<<
 rule-providers:
   AD_Block:
-    <<: *DOMAIN
+    <<: *domain
     url: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Clash.mrs
   Lan:
-    <<: *DOMAIN
+    <<: *domain
     url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/GEOSITE/private.mrs
   Lan_IP:
     <<: *ipcidr
@@ -402,22 +402,22 @@ rule-providers:
     <<: *classical
     url: https://raw.githubusercontent.com/ConsHorGod/MY_RULE/main/RULESET/China_ASN.yaml
   CN_DOMAIN:
-    <<: *DOMAIN
+    <<: *domain
     url: https://raw.githubusercontent.com/ConsHorGod/MY_RULE/main/RULESET/ChinaMax_DOMAIN.mrs
   CN_IP:
     <<: *ipcidr
     url: https://raw.githubusercontent.com/ConsHorGod/MY_RULE/main/RULESET/ChinaMax_IP.mrs
   GLOBAL_DOMAIN:
-    <<: *DOMAIN
+    <<: *domain
     url: https://github.com/ConsHorGod/Clash/raw/refs/heads/main/RULESET/Global_DOMAIN.mrs
   GLOBAL_IP:
     <<: *ipcidr
     url: https://github.com/ConsHorGod/Clash/raw/refs/heads/main/RULESET/Global_IP.mrs
   AI:
-    <<: *DOMAIN
+    <<: *domain
     url: https://raw.githubusercontent.com/DustinWin/ruleset_geodata/mihomo-ruleset/ai.mrs
   TikTok:
-    <<: *DOMAIN
+    <<: *domain
     url: https://raw.githubusercontent.com/DustinWin/ruleset_geodata/mihomo-ruleset/tiktok.mrs
 #>>>>>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<<<<<<<
 #>>>>>>>>>>>>>>>>>>>>>分流規則<<<<<<<<<<<<<<<<<<<<
