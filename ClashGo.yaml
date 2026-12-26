@@ -303,7 +303,7 @@ proxy-providers:
     type: http
     path: ./provide/主機場.yml
 #>>>>>>⚠️url填寫機場訂閱⚠️<<<<<<#
-    url: https://cdn2.xmrth.one/s/9dkc7icn1whs-dd913f47?clash=1
+    url: https://scyydsbgw.xm-pass.one/feed/b28cb01956ada3db964c5107ee338c45
     interval: 86400
     health-check:
       enable: true
@@ -323,7 +323,7 @@ proxy-providers:
     type: http
     path: ./provide/副機場.yml
 #>>>>>>⚠️url填寫機場訂閱⚠️<<<<<<#
-    url: https://7777699.xyz/api/v1/owo?OwO=0383ff2f085b21af3985fa80fd340bdd
+    url: https://cdn2.xmrth.one/s/9dkc7icn1whs-dd913f47?clash=1
     interval: 86400
     health-check:
       enable: true
@@ -343,7 +343,7 @@ proxy-providers:
     type: http
     path: ./provide/其它機場.yml
 #>>>>>>⚠️url填寫機場訂閱⚠️<<<<<<#
-    url: https://scyydsbgw.xm-pass.one/feed/b28cb01956ada3db964c5107ee338c45
+    url: https://7777699.xyz/api/v1/owo?OwO=0383ff2f085b21af3985fa80fd340bdd
     interval: 86400
     health-check:
       enable: true
