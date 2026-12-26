@@ -99,15 +99,14 @@ dns:
       - 'system'
     GEOSITE:apple:
       - 'system'
+    RULE-SET:MY_DIRECT:
+      - 'system'
     GEOSITE:tencent:
       - 'https://doh.pub/dns-query'
     GEOSITE:alibaba:
       - 'https://dns.alidns.com/dns-query'
     GEOSITE:bytedance:
       - '180.184.1.1'
-    RULE-SET:MY_DIRECT:
-      - 'https://dns.alidns.com/dns-query'
-      - 'https://doh.pub/dns-query'
     RULE-SET:CN_DOMAIN:
       - 'https://dns.alidns.com/dns-query'
       - 'https://doh.pub/dns-query'
