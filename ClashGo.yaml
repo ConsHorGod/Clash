@@ -13,7 +13,7 @@ geodata-mode: true
 geo-auto-update: true
 geox-url:
   geoip: https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geoip.dat
-  GEOSITE: https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/GEOSITE.dat
+  GEOSITE: https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geosite.dat
   mmdb: https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/country.mmdb
   asn: https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/GeoLite2-ASN.mmdb
 profile:
@@ -134,13 +134,13 @@ proxy-groups:
   lazy: false
   hidden: false
   type: select
-  proxies: [主機場(HK), 主機場©(HK), 副機場(HK), 其它機場(HK), 主機場(JP), 主機場©(JP), 副機場(JP), 其它節點, 急救機場, DIRECT]
+  proxies: [№.１_主機場(HK), №.２_主機場(HK), 副機場(HK), 其它機場(HK), №.１_主機場(JP), №.２_主機場(JP), 副機場(JP), 其它節點, 急救機場, DIRECT]
 - name: 系統通知
   icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/Final.png
   lazy: false
   hidden: false
   type: select
-  proxies: [DIRECT, 主機場(HK), 主機場©(HK), 副機場(HK)]
+  proxies: [DIRECT, №.１_主機場(HK), №.２_主機場(HK), 副機場(HK)]
 - name: 系統更新
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Puzzle.png
   tfo: true
@@ -154,28 +154,28 @@ proxy-groups:
   lazy: false
   hidden: false
   type: select
-  proxies: [主機場(HK), 主機場(HK直連), 主機場©(HK), 副機場(HK), 其它機場(HK)]
+  proxies: [№.１_主機場(HK), №.１_主機場(HK直連), №.２_主機場(HK), 副機場(HK), 其它機場(HK)]
 - name: 國際抖音
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TikTok.png
   tfo: true
   lazy: false
   hidden: false
   type: select
-  proxies: [主機場(JP), 主機場©(JP), 副機場(JP), 主機場(US), 主機場©(US), 副機場(US)]
+  proxies: [№.１_主機場(JP), №.２_主機場(JP), 副機場(JP), №.１_主機場(US), №.２_主機場(US), 副機場(US)]
 - name: HBOMAX
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/HBO_Max.png
   tfo: true
   lazy: false
   hidden: false
   type: select
-  proxies: [主機場(HK), 主機場©(HK), 副機場(HK), 其它機場(HK)]
+  proxies: [№.１_主機場(HK), №.２_主機場(HK), 副機場(HK), 其它機場(HK)]
 - name: 人工智能
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Bot.png
   tfo: true
   lazy: false
   hidden: false
   type: select
-  proxies: [主機場(JP),主機場©(JP), 副機場(JP), 主機場(US), 主機場©(US), 副機場(US), 主機場(HK), 主機場©(HK), 副機場(HK)]
+  proxies: [№.１_主機場(JP),№.２_主機場(JP), 副機場(JP), №.１_主機場(US), №.２_主機場(US), 副機場(US), №.１_主機場(HK), №.２_主機場(HK), 副機場(HK)]
 - name: 廣告攔截
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/AdBlack.png
   hidden: false
@@ -188,8 +188,8 @@ proxy-groups:
   hidden: false
   type: select
   filter: ^(?!.*(US 0|JP 0|TW 0|过期|客户端|推荐|官网|失联|发布|流量|剩余|群|套餐|客服|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|香港|HK|Hong|川日|东京|大阪|泉日|埼玉|Japan|日本|JP)).*$
-  use: [主機場, 主機場©, 副機場, 其它機場]
-- name: 主機場(HK)
+  use: [№.１_主機場, №.２_主機場, 副機場, 其它機場]
+- name: №.１_主機場(HK)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
   tfo: true
   lazy: false
@@ -197,8 +197,8 @@ proxy-groups:
   type: url-test
   url: https://cp.cloudflare.com/generate_204
   filter: 香港
-  use: [主機場]
-- name: 主機場©(HK)
+  use: [№.１_主機場]
+- name: №.２_主機場(HK)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
   tfo: true
   lazy: false
@@ -206,8 +206,8 @@ proxy-groups:
   type: url-test
   url: https://cp.cloudflare.com/generate_204
   filter: 香港
-  use: [主機場©]
-- name: 主機場(HK直連)
+  use: [№.２_主機場]
+- name: №.１_主機場(HK直連)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
   tfo: true
   lazy: false
@@ -215,7 +215,7 @@ proxy-groups:
   type: url-test
   url: https://cp.cloudflare.com/generate_204
   filter: ^(?!.*?香港).*HK
-  use: [主機場]
+  use: [№.１_主機場]
 - name: 副機場(HK)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
   tfo: true
@@ -225,7 +225,7 @@ proxy-groups:
   url: https://cp.cloudflare.com/generate_204
   filter: 香港|HK
   use: [副機場]
-- name: 主機場(JP)
+- name: №.１_主機場(JP)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Japan.png
   tfo: true
   lazy: false
@@ -233,8 +233,8 @@ proxy-groups:
   type: url-test
   url: https://cp.cloudflare.com/generate_204
   filter: 日本
-  use: [主機場]
-- name: 主機場©(JP)
+  use: [№.１_主機場]
+- name: №.２_主機場(JP)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Japan.png
   tfo: true
   lazy: false
@@ -242,7 +242,7 @@ proxy-groups:
   type: url-test
   url: https://cp.cloudflare.com/generate_204
   filter: 日本
-  use: [主機場©]
+  use: [№.２_主機場]
 - name: 副機場(JP)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
   tfo: true
@@ -252,7 +252,7 @@ proxy-groups:
   url: https://cp.cloudflare.com/generate_204
   filter: 日本|JP
   use: [副機場]
-- name: 主機場(US)
+- name: №.１_主機場(US)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/United_States.png
   tfo: true
   lazy: false
@@ -260,8 +260,8 @@ proxy-groups:
   type: url-test
   url: https://cp.cloudflare.com/generate_204
   filter: 美国
-  use: [主機場]
-- name: 主機場©(US)
+  use: [№.１_主機場]
+- name: №.２_主機場(US)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/United_States.png
   tfo: true
   lazy: false
@@ -269,7 +269,7 @@ proxy-groups:
   type: url-test
   url: https://cp.cloudflare.com/generate_204
   filter: 美国
-  use: [主機場©]
+  use: [№.２_主機場]
 - name: 副機場(US)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
   tfo: true
@@ -299,19 +299,19 @@ proxy-groups:
 #>>>>>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<<<<<<<
 #>>>>>>>>>>>>>>>>>>>>>機場訂閱<<<<<<<<<<<<<<<<<<<<
 proxy-providers:
-  主機場:
+  №.１_主機場:
     type: http
-    path: ./provide/主機場.yml
+    path: ./provide/№.１_主機場.yml
 #>>>>>>⚠️url填寫機場訂閱⚠️<<<<<<#
-    url: https://scyydsbgw.xm-pass.one/feed/b28cb01956ada3db964c5107ee338c45
+    url: https://cdn2.xmrth.one/s/9dkc7icn1whs-dd913f47?clash=1
     interval: 86400
     health-check:
       enable: true
       url: https://cp.cloudflare.com/generate_204
       interval: 600
-  主機場©:
+  №.２_主機場:
     type: http
-    path: ./provide/主機場(C).yml
+    path: ./provide/№.１_主機場_№.１.yml
 #>>>>>>⚠️url填寫機場訂閱⚠️<<<<<<#
     url: https://cf.xmrth.one/x/r16m08mn72rm-d7632f67?clash=1&neo=0&dns=1&ipv6=1
     interval: 86400
@@ -323,7 +323,7 @@ proxy-providers:
     type: http
     path: ./provide/副機場.yml
 #>>>>>>⚠️url填寫機場訂閱⚠️<<<<<<#
-    url: https://cdn2.xmrth.one/s/9dkc7icn1whs-dd913f47?clash=1
+    url: https://7777699.xyz/api/v1/owo?OwO=0383ff2f085b21af3985fa80fd340bdd
     interval: 86400
     health-check:
       enable: true
@@ -343,7 +343,7 @@ proxy-providers:
     type: http
     path: ./provide/其它機場.yml
 #>>>>>>⚠️url填寫機場訂閱⚠️<<<<<<#
-    url: https://7777699.xyz/api/v1/owo?OwO=0383ff2f085b21af3985fa80fd340bdd
+    url: https://scyydsbgw.xm-pass.one/feed/b28cb01956ada3db964c5107ee338c45
     interval: 86400
     health-check:
       enable: true
