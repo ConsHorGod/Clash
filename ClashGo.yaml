@@ -157,8 +157,8 @@ proxy-groups:
   use:
     - №.1_主機場XMR
     - №.2_主機場XMR
+    - №.3_主機場Cat
     - 副機場LXY
-    - SakuraCat
 - name: 國際抖音
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TikTok.png
   tfo: true
