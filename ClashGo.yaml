@@ -134,13 +134,21 @@ proxy-groups:
   lazy: false
   hidden: false
   type: select
-  proxies: [№.1_主機場XMR(HK), №.2_主機場XMR(HK), 副機場LXY(HK), 其它機場SCWL(HK), №.1_主機場XMR(JP), №.2_主機場XMR(JP), 副機場LXY(JP), 其它節點, 急救機場FNY, DIRECT]
+  proxies:
+    - 香港特區
+    - 日本島國
+    - 美利堅國
+    - 其它節點
+    - 急救機場FNY
+    - DIRECT
 - name: 系統通知
   icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/Final.png
   lazy: false
   hidden: false
-  type: select
-  proxies: [DIRECT, №.1_主機場XMR(HK), №.2_主機場XMR(HK), 副機場LXY(HK)]
+  type: fallback
+  proxies:
+    - 國際互聯
+    - DIRECT
 - name: 系統更新
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Puzzle.png
   tfo: true
@@ -159,32 +167,71 @@ proxy-groups:
     - №.2_主機場XMR
     - №.3_主機場Cat
     - 副機場LXY
+    - 其它機場SCWL
+  filter: 香港
 - name: 國際抖音
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TikTok.png
   tfo: true
   lazy: false
   hidden: false
   type: select
-  proxies: [№.1_主機場XMR(JP), №.2_主機場XMR(JP), 副機場LXY(JP), №.1_主機場XMR(US), №.2_主機場XMR(US), 副機場LXY(US)]
-- name: HBOMAX
-  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/HBO_Max.png
-  tfo: true
-  lazy: false
-  hidden: false
-  type: select
-  proxies: [№.1_主機場XMR(HK), №.2_主機場XMR(HK), 副機場LXY(HK), 其它機場SCWL(HK)]
+  proxies:
+    - 日本島國
+    - 美利堅國
 - name: 人工智能
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Bot.png
   tfo: true
   lazy: false
   hidden: false
   type: select
-  proxies: [№.1_主機場XMR(JP),№.2_主機場XMR(JP), 副機場LXY(JP), №.1_主機場XMR(US), №.2_主機場XMR(US), 副機場LXY(US), №.1_主機場XMR(HK), №.2_主機場XMR(HK), 副機場LXY(HK)]
+  proxies:
+    - 香港特區
+    - 日本島國
+    - 美利堅國
 - name: 廣告攔截
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/AdBlack.png
   hidden: false
   type: select
   proxies: [REJECT-DROP, DIRECT]
+- name: 香港特區
+  type: url-test
+  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
+  use:
+    - №.1_主機場XMR
+    - №.2_主機場XMR
+    - №.3_主機場Cat
+    - 副機場LXY
+    - 其它機場SCWL
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  filter: 香港
+  lazy: false
+- name: 日本島國
+  type: url-test
+  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Japan.png
+  filter: 日本
+  use:
+    - №.1_主機場XMR
+    - №.2_主機場XMR
+    - №.3_主機場Cat
+    - 副機場LXY
+    - 其它機場SCWL
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  lazy: false
+- name: 美利堅國
+  type: url-test
+  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/United_States.png
+  use:
+    - №.1_主機場XMR
+    - №.2_主機場XMR
+    - №.3_主機場Cat
+    - 副機場LXY
+    - 其它機場SCWL
+  filter: 美国
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  lazy: false
 - name: 其它節點
   icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/AAEX.png
   tfo: true
@@ -192,106 +239,12 @@ proxy-groups:
   hidden: false
   type: select
   filter: ^(?!.*(US 0|JP 0|TW 0|过期|客户端|推荐|官网|失联|发布|流量|剩余|群|套餐|客服|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|香港|HK|Hong|川日|东京|大阪|泉日|埼玉|Japan|日本|JP)).*$
-  use: [№.1_主機場XMR, №.2_主機場XMR, 副機場LXY, 其它機場SCWL]
-- name: №.1_主機場XMR(HK)
-  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
-  tfo: true
-  lazy: false
-  hidden: true
-  type: url-test
-  url: https://cp.cloudflare.com/generate_204
-  filter: 香港
-  use: [№.1_主機場XMR]
-- name: №.2_主機場XMR(HK)
-  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
-  tfo: true
-  lazy: false
-  hidden: true
-  type: url-test
-  url: https://cp.cloudflare.com/generate_204
-  filter: 香港
-  use: [№.2_主機場XMR]
-- name: №.1_主機場XMR(HK直連)
-  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
-  tfo: true
-  lazy: false
-  hidden: true
-  type: url-test
-  url: https://cp.cloudflare.com/generate_204
-  filter: ^(?!.*?香港).*HK
-  use: [№.1_主機場XMR]
-- name: 副機場LXY(HK)
-  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
-  tfo: true
-  lazy: false
-  hidden: true
-  type: url-test
-  url: https://cp.cloudflare.com/generate_204
-  filter: 香港|HK
-  use: [副機場LXY]
-- name: №.1_主機場XMR(JP)
-  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Japan.png
-  tfo: true
-  lazy: false
-  hidden: true
-  type: url-test
-  url: https://cp.cloudflare.com/generate_204
-  filter: 日本
-  use: [№.1_主機場XMR]
-- name: №.2_主機場XMR(JP)
-  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Japan.png
-  tfo: true
-  lazy: false
-  hidden: true
-  type: url-test
-  url: https://cp.cloudflare.com/generate_204
-  filter: 日本
-  use: [№.2_主機場XMR]
-- name: 副機場LXY(JP)
-  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
-  tfo: true
-  lazy: false
-  hidden: true
-  type: url-test
-  url: https://cp.cloudflare.com/generate_204
-  filter: 日本|JP
-  use: [副機場LXY]
-- name: №.1_主機場XMR(US)
-  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/United_States.png
-  tfo: true
-  lazy: false
-  hidden: true
-  type: url-test
-  url: https://cp.cloudflare.com/generate_204
-  filter: 美国
-  use: [№.1_主機場XMR]
-- name: №.2_主機場XMR(US)
-  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/United_States.png
-  tfo: true
-  lazy: false
-  hidden: true
-  type: url-test
-  url: https://cp.cloudflare.com/generate_204
-  filter: 美国
-  use: [№.2_主機場XMR]
-- name: 副機場LXY(US)
-  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
-  tfo: true
-  lazy: false
-  hidden: true
-  type: url-test
-  url: https://cp.cloudflare.com/generate_204
-  filter: 美国|US
-  use: [副機場LXY]
-- name: 其它機場SCWL(HK)
-  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
-  tfo: true
-  lazy: false
-  hidden: false
-  type: url-test
-  url: https://cp.cloudflare.com/generate_204
-  filter: '香港|HK'
-  use: [其它機場SCWL]
+  use:
+    - №.1_主機場XMR
+    - №.2_主機場XMR
+    - 副機場LXY
+    - 其它機場SCWL
+    - №.3_主機場Cat
 - name: 急救機場FNY
   icon: https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Rookie.png
   tfo: true
@@ -447,7 +400,6 @@ rules:
   - RULE-SET,TikTok,國際抖音
   - GEOSITE,telegram,飛機電報
   - GEOIP,TELEGRAM,飛機電報,no-resolve
-  - GEOSITE,hbo,HBOMAX
   #- RULE-SET,GLOBAL_DOMAIN,國際互聯
   #- RULE-SET,GLOBAL_IP,國際互聯,no-resolve
   - RULE-SET,CN_ASN,DIRECT
