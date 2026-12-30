@@ -40,7 +40,7 @@ dns:
   prefer-h3: false
   use-hosts: true
   use-system-hosts: true
-  ipv6: false
+  ipv6: true
   respect-rules: true
   enhanced-mode: fake-ip
   fake-ip-range: 198.18.0.1/16
@@ -55,17 +55,17 @@ dns:
     - 'RULE-SET,iOS_OTA,real-ip'
     - 'GEOSITE,apple,real-ip'
     - 'RULE-SET,MY_DIRECT,real-ip'
-    - 'RULE-SET,CN_DOMAIN,real-ip'
+    - 'GEOSITE,cn,real-ip'
     - 'RULE-SET,MY_PROXY,fake-ip'
     - 'RULE-SET,AI,fake-ip'
     - 'RULE-SET,TikTok,fake-ip'
     - 'GEOSITE,telegram,fake-ip'
-    - 'GEOSITE,hbo,fake-ip'
-    #- 'RULE-SET,GLOBAL_DOMAIN,fake-ip'
     - 'MATCH,fake-ip'
   default-nameserver:
     - '223.5.5.5'
+    - '2400:3200::1'
     - '119.29.29.29'
+    - '2402:4e00::'
   proxy-server-nameserver:
     - 'https://dns.alidns.com/dns-query'
     - 'https://doh.pub/dns-query'
@@ -98,15 +98,12 @@ dns:
       - 'https://dns.alidns.com/dns-query'
     GEOSITE:bytedance:
       - '180.184.1.1'
-    RULE-SET:CN_DOMAIN:
+    GEOSITE:cn:
       - 'https://dns.alidns.com/dns-query'
       - 'https://doh.pub/dns-query'
-    #GEOSITE:cn:
-    #  - 'https://dns.alidns.com/dns-query'
-    #  - 'https://doh.pub/dns-query'
-    RULE-SET,GLOBAL_DOMAIN:
-      - 'https://cloudflare-dns.com/dns-query'
-      - 'https://dns.google/dns-query'
+    #GEOSITE:geolocation-!cn:
+    #  - 'https://cloudflare-dns.com/dns-query'
+    #  - 'https://dns.google/dns-query'
 # 嗅探配置
 sniffer:
   enable: true
@@ -361,18 +358,6 @@ rule-providers:
   CN_ASN:
     <<: *classical
     url: https://raw.githubusercontent.com/ConsHorGod/MY_RULE/main/RULESET/China_ASN.yaml
-  CN_DOMAIN:
-    <<: *domain
-    url: https://raw.githubusercontent.com/ConsHorGod/MY_RULE/main/RULESET/ChinaMax_Domain.mrs
-  CN_IP:
-    <<: *ipcidr
-    url: https://raw.githubusercontent.com/ConsHorGod/MY_RULE/main/RULESET/ChinaMax_IP.mrs
-  GLOBAL_DOMAIN:
-    <<: *domain
-    url: https://github.com/ConsHorGod/Clash/raw/refs/heads/main/RULESET/Global_Domain.mrs
-  GLOBAL_IP:
-    <<: *ipcidr
-    url: https://github.com/ConsHorGod/Clash/raw/refs/heads/main/RULESET/Global_IP.mrs
   AI:
     <<: *domain
     url: https://raw.githubusercontent.com/DustinWin/ruleset_geodata/mihomo-ruleset/ai.mrs
@@ -393,15 +378,14 @@ rules:
   - RULE-SET,AD_Block,廣告攔截,no-resolve
   - GEOSITE,apple,DIRECT
   - RULE-SET,MY_DIRECT,DIRECT
-  - RULE-SET,CN_IP,DIRECT,no-resolve
-  - RULE-SET,CN_DOMAIN,DIRECT
+  - GEOSITE,cn,DIRECT
   - RULE-SET,MY_PROXY,國際互聯
   - RULE-SET,AI,人工智能
   - RULE-SET,TikTok,國際抖音
   - GEOSITE,telegram,飛機電報
   - GEOIP,TELEGRAM,飛機電報,no-resolve
-  #- RULE-SET,GLOBAL_DOMAIN,國際互聯
-  #- RULE-SET,GLOBAL_IP,國際互聯,no-resolve
+  #- GEOSITE,geolocation-!cn,國際互聯
   - RULE-SET,CN_ASN,DIRECT
+  - GEOIP,CN,DIRECT,no-resolve
   #- NOT,((OR,((DST-PORT,80),(DST-PORT,443)))),DIRECT
   - MATCH,國際互聯,dns-failed
