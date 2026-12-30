@@ -134,13 +134,13 @@ proxy-groups:
   lazy: false
   hidden: false
   type: select
-  proxies: [№.1_主機場[XMR](HK), №.2_主機場[XMR][XMR](HK), 副機場(HK), 其它機場(HK), №.1_主機場[XMR](JP), №.2_主機場[XMR][XMR](JP), 副機場(JP), 其它節點, 急救機場, DIRECT]
+  proxies: [№.1_主機場[XMR](HK), №.2_主機場[XMR](HK), 副機場(HK), 其它機場(HK), №.1_主機場[XMR](JP), №.2_主機場[XMR](JP), 副機場(JP), 其它節點, 急救機場, DIRECT]
 - name: 系統通知
   icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/Final.png
   lazy: false
   hidden: false
   type: select
-  proxies: [DIRECT, №.1_主機場[XMR](HK), №.2_主機場[XMR][XMR](HK), 副機場(HK)]
+  proxies: [DIRECT, №.1_主機場[XMR](HK), №.2_主機場[XMR](HK), 副機場(HK)]
 - name: 系統更新
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Puzzle.png
   tfo: true
@@ -153,8 +153,12 @@ proxy-groups:
   tfo: true
   lazy: false
   hidden: false
-  type: select
-  proxies: [№.1_主機場[XMR](HK), №.1_主機場[XMR](HK直連), №.2_主機場[XMR](HK), 副機場(HK), 其它機場(HK)]
+  type: url-test
+  use:
+    - №.1_主機場[XMR]
+    - №.2_主機場[XMR]
+    - 副機場
+    - SakuraCat
 - name: 國際抖音
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TikTok.png
   tfo: true
@@ -319,7 +323,7 @@ proxy-providers:
       enable: true
       url: https://cp.cloudflare.com/generate_204
       interval: 600
-  №.3_主機場[CAT]:
+  №.3_主機場[Cat]:
     type: http
     path: ./provide/№.3_主機場.yml
 #>>>>>>⚠️url填寫機場訂閱⚠️<<<<<<#
