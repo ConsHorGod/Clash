@@ -147,7 +147,7 @@ proxy-groups:
   hidden: false
   type: fallback
   proxies:
-    - 國際互聯
+    - 香港特區
     - DIRECT
 - name: 系統更新
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Puzzle.png
