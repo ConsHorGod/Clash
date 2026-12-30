@@ -47,79 +47,79 @@ dns:
   fake-ip-range6: fdfe:dcba:9876::1/64
   fake-ip-filter-mode: rule
   fake-ip-filter: 
-    - 'DOMAIN,dns.alidns.com,real-ip'
-    - 'DOMAIN,doh.pub,real-ip'
-    - 'DOMAIN,cloudflare-dns.com,real-ip'
-    - 'DOMAIN,dns.google,real-ip'
-    - 'RULE-SET,iOS_PUSH,real-ip'
-    - 'RULE-SET,iOS_OTA,real-ip'
-    - 'GEOSITE,apple,real-ip'
-    - 'RULE-SET,MY_DIRECT,real-ip'
-    - 'GEOSITE,tencent,real-ip'
-    - 'GEOSITE,alibaba,real-ip'
-    - 'GEOSITE,bytedance,real-ip'
-    - 'GEOSITE,jd,real-ip'
-    - 'GEOSITE,meituan,real-ip'
-    - 'GEOSITE,cn,real-ip'
-    - 'RULE-SET,MY_PROXY,fake-ip'
-    - 'RULE-SET,AI,fake-ip'
-    - 'RULE-SET,TikTok,fake-ip'
-    - 'GEOSITE,telegram,fake-ip'
-    - 'MATCH,fake-ip'
+    - DOMAIN,dns.alidns.com,real-ip
+    - DOMAIN,doh.pub,real-ip
+    - DOMAIN,cloudflare-dns.com,real-ip
+    - DOMAIN,dns.google,real-ip
+    - RULE-SET,iOS_PUSH,real-ip
+    - RULE-SET,iOS_OTA,real-ip
+    - GEOSITE,apple,real-ip
+    - RULE-SET,MY_DIRECT,real-ip
+    - GEOSITE,tencent,real-ip
+    - GEOSITE,alibaba,real-ip
+    - GEOSITE,bytedance,real-ip
+    - GEOSITE,jd,real-ip
+    - GEOSITE,meituan,real-ip
+    - GEOSITE,cn,real-ip
+    - RULE-SET,MY_PROXY,fake-ip
+    - RULE-SET,AI,fake-ip
+    - RULE-SET,TikTok,fake-ip
+    - GEOSITE,telegram,fake-ip
+    - MATCH,fake-ip
   default-nameserver:
-    - '223.5.5.5'
+    - 223.5.5.5
     - '2400:3200::1'
-    - '119.29.29.29'
+    - 119.29.29.29
     - '2402:4e00::'
   proxy-server-nameserver:
-    - 'https://dns.alidns.com/dns-query'
-    - 'https://doh.pub/dns-query'
+    - https://dns.alidns.com/dns-query
+    - https://doh.pub/dns-query
   nameserver:
-    - 'https://cloudflare-dns.com/dns-query'
-    - 'https://dns.google/dns-query'
+    - https://cloudflare-dns.com/dns-query
+    - https://dns.google/dns-query
   direct-nameserver:
-    - 'https://dns.alidns.com/dns-query'
-    - 'https://doh.pub/dns-query'
+    - https://dns.alidns.com/dns-query
+    - https://doh.pub/dns-query
   direct-nameserver-follow-policy: true
 # DNS分流
   nameserver-policy:
     dns.alidns.com:
-      - '223.5.5.5'
+      - 223.5.5.5
       - '2400:3200::1'
     doh.pub:
-      - '119.29.29.29'
+      - 119.29.29.29
       - '2402:4e00::'
     RULE-SET:iOS_PUSH:
-      - 'system'
+      - system
     RULE-SET:iOS_OTA:
-      - 'system'
+      - system
     GEOSITE:apple:
-      - 'system'
+      - system
     RULE-SET:MY_DIRECT:
-      - '223.5.5.5'
+      - 223.5.5.5
       - '2400:3200::1'
-      - '119.29.29.29'
+      - 119.29.29.29
       - '2402:4e00::'
     GEOSITE:tencent:
-      - '119.29.29.29'
+      - 119.29.29.29
       - '2402:4e00::'
     GEOSITE:alibaba:
-      - '223.5.5.5'
+      - 223.5.5.5'
       - '2400:3200::1'
     GEOSITE:jd:
-      - '119.29.29.29'
+      - 119.29.29.29
       - '2402:4e00::'
     GEOSITE:meituan:
-      - '119.29.29.29'
+      - 119.29.29.29
       - '2402:4e00::'
     GEOSITE:bytedance:
-      - '180.184.1.1'
+      - 180.184.1.1
     GEOSITE:cn:
-      - 'https://dns.alidns.com/dns-query'
-      - 'https://doh.pub/dns-query'
+      - https://dns.alidns.com/dns-query
+      - https://doh.pub/dns-query
     #GEOSITE:geolocation-!cn:
-    #  - 'https://cloudflare-dns.com/dns-query'
-    #  - 'https://dns.google/dns-query'
+    #  - https://cloudflare-dns.com/dns-query
+    #  - https://dns.google/dns-query
 # 嗅探配置
 sniffer:
   enable: true
