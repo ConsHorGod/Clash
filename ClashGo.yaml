@@ -152,7 +152,7 @@ proxy-groups:
     - 日本島國
     - 美利堅國
     - 其它節點
-    - 急救機場FNY
+    - 急救機場[飞鸟云]
     - DIRECT
 - name: 系統通知
   icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/Final.png
@@ -178,9 +178,9 @@ proxy-groups:
   use:
     - №.1_主機場XMR
     - №.2_主機場XMR
-    - №.3_主機場Cat
-    - 副機場LXY
-    - 其它機場SCWL
+    - №.3_主機場[sakuracat]
+    - 副機場[良心云]
+    - 其它機場[顺畅网络]
   filter: 香港
 - name: 國際抖音
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TikTok.png
@@ -212,9 +212,9 @@ proxy-groups:
   use:
     - №.1_主機場XMR
     - №.2_主機場XMR
-    - №.3_主機場Cat
-    - 副機場LXY
-    - 其它機場SCWL
+    - №.3_主機場[sakuracat]
+    - 副機場[良心云]
+    - 其它機場[顺畅网络]
   url: https://www.gstatic.com/generate_204
   interval: 300
   filter: 香港
@@ -226,9 +226,9 @@ proxy-groups:
   use:
     - №.1_主機場XMR
     - №.2_主機場XMR
-    - №.3_主機場Cat
-    - 副機場LXY
-    - 其它機場SCWL
+    - №.3_主機場[sakuracat]
+    - 副機場[良心云]
+    - 其它機場[顺畅网络]
   url: https://www.gstatic.com/generate_204
   interval: 300
   lazy: false
@@ -238,9 +238,9 @@ proxy-groups:
   use:
     - №.1_主機場XMR
     - №.2_主機場XMR
-    - №.3_主機場Cat
-    - 副機場LXY
-    - 其它機場SCWL
+    - №.3_主機場[sakuracat]
+    - 副機場[良心云]
+    - 其它機場[顺畅网络]
   filter: 美国
   url: https://www.gstatic.com/generate_204
   interval: 300
@@ -255,17 +255,17 @@ proxy-groups:
   use:
     - №.1_主機場XMR
     - №.2_主機場XMR
-    - 副機場LXY
-    - 其它機場SCWL
-    - №.3_主機場Cat
-- name: 急救機場FNY
+    - 副機場[良心云]
+    - 其它機場[顺畅网络]
+    - №.3_主機場[sakuracat]
+- name: 急救機場[飞鸟云]
   icon: https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Rookie.png
   tfo: true
   lazy: false
   hidden: false
   type: url-test
   url: https://cp.cloudflare.com/generate_204
-  use: [急救機場FNY]
+  use: [急救機場[飞鸟云]]
 #>>>>>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<<<<<<<
 #>>>>>>>>>>>>>>>>>>>>>機場訂閱<<<<<<<<<<<<<<<<<<<<
 proxy-providers:
@@ -289,7 +289,7 @@ proxy-providers:
       enable: true
       url: https://cp.cloudflare.com/generate_204
       interval: 600
-  №.3_主機場Cat:
+  №.3_主機場[sakuracat]:
     type: http
     path: ./provide/№.3_主機場.yml
 #>>>>>>⚠️url填寫機場訂閱⚠️<<<<<<#
@@ -299,7 +299,7 @@ proxy-providers:
       enable: true
       url: https://cp.cloudflare.com/generate_204
       interval: 600
-  副機場LXY:
+  副機場[良心云]:
     type: http
     path: ./provide/副機場.yml
 #>>>>>>⚠️url填寫機場訂閱⚠️<<<<<<#
@@ -309,7 +309,7 @@ proxy-providers:
       enable: true
       url: https://cp.cloudflare.com/generate_204
       interval: 600
-  急救機場FNY:
+  急救機場[飞鸟云]:
     type: http
     path: ./provide/急救機場.yml
 #>>>>>>⚠️url填寫機場訂閱⚠️<<<<<<#
@@ -319,7 +319,7 @@ proxy-providers:
       enable: true
       url: https://cp.cloudflare.com/generate_204
       interval: 600
-  其它機場SCWL:
+  其它機場[顺畅网络]:
     type: http
     path: ./provide/其它機場.yml
 #>>>>>>⚠️url填寫機場訂閱⚠️<<<<<<#
