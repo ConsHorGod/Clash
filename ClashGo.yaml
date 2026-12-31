@@ -173,7 +173,7 @@ proxy-groups:
 - name: 飛機電報
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Telegram.png
   interval: 300
-  tolerance: 50
+  tolerance: 20
   tfo: true
   lazy: false
   hidden: true
@@ -213,7 +213,7 @@ proxy-groups:
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
   url: https://www.gstatic.com/generate_204
   interval: 300
-  tolerance: 50
+  tolerance: 20
   tfo: true
   lazy: false
   hidden: false
@@ -229,7 +229,7 @@ proxy-groups:
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Japan.png
   url: https://www.gstatic.com/generate_204
   interval: 300
-  tolerance: 50
+  tolerance: 20
   tfo: true
   lazy: false
   hidden: false
@@ -245,7 +245,7 @@ proxy-groups:
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/United_States.png
   url: https://www.gstatic.com/generate_204
   interval: 300
-  tolerance: 50
+  tolerance: 20
   tfo: true
   lazy: false
   hidden: false
@@ -261,7 +261,7 @@ proxy-groups:
   icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/AAEX.png
   url: https://www.gstatic.com/generate_204
   interval: 300
-  tolerance: 50
+  tolerance: 20
   tfo: true
   lazy: false
   hidden: false
@@ -276,7 +276,7 @@ proxy-groups:
 - name: 急救機場[飞鸟云]
   icon: https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Rookie.png
   interval: 300
-  tolerance: 50
+  tolerance: 20
   tfo: true
   lazy: false
   hidden: false
