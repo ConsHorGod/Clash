@@ -152,7 +152,7 @@ proxy-groups:
     - 日本島國
     - 美利堅國
     - 其它節點
-    - 急救機場[飞鸟云]
+    - 急救機場(飞鸟云)
     - DIRECT
 - name: 系統通知
   icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/Final.png
@@ -176,11 +176,11 @@ proxy-groups:
   hidden: false
   type: url-test
   use:
-    - №.1_主機場XMR
-    - №.2_主機場XMR
-    - №.3_主機場[sakuracat]
-    - 副機場[良心云]
-    - 其它機場[顺畅网络]
+    - №.1_主機場(XMR)
+    - №.2_主機場(XMR)
+    - №.3_主機場(sakuracat)
+    - 副機場(良心云)
+    - 其它機場(顺畅网络)
   filter: 香港
 - name: 國際抖音
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TikTok.png
@@ -210,11 +210,11 @@ proxy-groups:
   type: url-test
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
   use:
-    - №.1_主機場XMR
-    - №.2_主機場XMR
-    - №.3_主機場[sakuracat]
-    - 副機場[良心云]
-    - 其它機場[顺畅网络]
+    - №.1_主機場(XMR)
+    - №.2_主機場(XMR)
+    - №.3_主機場(sakuracat)
+    - 副機場(良心云)
+    - 其它機場(顺畅网络)
   url: https://www.gstatic.com/generate_204
   interval: 300
   filter: 香港
@@ -224,11 +224,11 @@ proxy-groups:
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Japan.png
   filter: 日本
   use:
-    - №.1_主機場XMR
-    - №.2_主機場XMR
-    - №.3_主機場[sakuracat]
-    - 副機場[良心云]
-    - 其它機場[顺畅网络]
+    - №.1_主機場(XMR)
+    - №.2_主機場(XMR)
+    - №.3_主機場(sakuracat)
+    - 副機場(良心云)
+    - 其它機場(顺畅网络)
   url: https://www.gstatic.com/generate_204
   interval: 300
   lazy: false
@@ -236,11 +236,11 @@ proxy-groups:
   type: url-test
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/United_States.png
   use:
-    - №.1_主機場XMR
-    - №.2_主機場XMR
-    - №.3_主機場[sakuracat]
-    - 副機場[良心云]
-    - 其它機場[顺畅网络]
+    - №.1_主機場(XMR)
+    - №.2_主機場(XMR)
+    - №.3_主機場(sakuracat)
+    - 副機場(良心云)
+    - 其它機場(顺畅网络)
   filter: 美国
   url: https://www.gstatic.com/generate_204
   interval: 300
@@ -253,23 +253,23 @@ proxy-groups:
   type: select
   filter: ^(?!.*(US 0|JP 0|TW 0|过期|客户端|推荐|官网|失联|发布|流量|剩余|群|套餐|客服|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|香港|HK|Hong|川日|东京|大阪|泉日|埼玉|Japan|日本|JP)).*$
   use:
-    - №.1_主機場XMR
-    - №.2_主機場XMR
-    - 副機場[良心云]
-    - 其它機場[顺畅网络]
-    - №.3_主機場[sakuracat]
-- name: 急救機場[飞鸟云]
+    - №.1_主機場(XMR)
+    - №.2_主機場(XMR)
+    - 副機場(良心云)
+    - 其它機場(顺畅网络)
+    - №.3_主機場(sakuracat)
+- name: 急救機場(飞鸟云)
   icon: https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Rookie.png
   tfo: true
   lazy: false
   hidden: false
   type: url-test
   url: https://cp.cloudflare.com/generate_204
-  use: 急救機場[飞鸟云]
+  use: 急救機場(飞鸟云)
 #>>>>>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<<<<<<<
 #>>>>>>>>>>>>>>>>>>>>>機場訂閱<<<<<<<<<<<<<<<<<<<<
 proxy-providers:
-  №.1_主機場XMR:
+  №.1_主機場(XMR):
     type: http
     path: ./provide/№.1_主機場.yml
 #>>>>>>⚠️url填寫機場訂閱⚠️<<<<<<#
@@ -279,7 +279,7 @@ proxy-providers:
       enable: true
       url: https://cp.cloudflare.com/generate_204
       interval: 600
-  №.2_主機場XMR:
+  №.2_主機場(XMR):
     type: http
     path: ./provide/№.2_主機場.yml
 #>>>>>>⚠️url填寫機場訂閱⚠️<<<<<<#
@@ -289,7 +289,7 @@ proxy-providers:
       enable: true
       url: https://cp.cloudflare.com/generate_204
       interval: 600
-  №.3_主機場[sakuracat]:
+  №.3_主機場(sakuracat):
     type: http
     path: ./provide/№.3_主機場.yml
 #>>>>>>⚠️url填寫機場訂閱⚠️<<<<<<#
@@ -299,7 +299,7 @@ proxy-providers:
       enable: true
       url: https://cp.cloudflare.com/generate_204
       interval: 600
-  副機場[良心云]:
+  副機場(良心云):
     type: http
     path: ./provide/副機場.yml
 #>>>>>>⚠️url填寫機場訂閱⚠️<<<<<<#
@@ -309,7 +309,7 @@ proxy-providers:
       enable: true
       url: https://cp.cloudflare.com/generate_204
       interval: 600
-  急救機場[飞鸟云]:
+  急救機場(飞鸟云):
     type: http
     path: ./provide/急救機場.yml
 #>>>>>>⚠️url填寫機場訂閱⚠️<<<<<<#
@@ -319,7 +319,7 @@ proxy-providers:
       enable: true
       url: https://cp.cloudflare.com/generate_204
       interval: 600
-  其它機場[顺畅网络]:
+  其它機場(顺畅网络):
     type: http
     path: ./provide/其它機場.yml
 #>>>>>>⚠️url填寫機場訂閱⚠️<<<<<<#
