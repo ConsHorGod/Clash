@@ -176,7 +176,7 @@ proxy-groups:
   tolerance: 20
   tfo: true
   lazy: false
-  hidden: true
+  hidden: false
   type: url-test
   filter: 香港
   use:
