@@ -172,10 +172,13 @@ proxy-groups:
     - REJECT-DROP
 - name: 飛機電報
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Telegram.png
+  interval: 300
+  tolerance: 50
   tfo: true
   lazy: false
-  hidden: false
+  hidden: true
   type: url-test
+  filter: 香港
   use:
     - №.1_主機場[XMRth]
     - №.2_主機場[XMRth]
@@ -208,21 +211,30 @@ proxy-groups:
   type: select
   proxies: [REJECT-DROP, DIRECT]
 - name: 香港特區
-  type: url-test
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  tfo: true
+  lazy: false
+  hidden: true
+  type: url-test
+  filter: 香港
   use:
     - №.1_主機場[XMRth]
     - №.2_主機場[XMRth]
     - №.3_主機場[sakuracat]
     - 副機場[良心云]
     - 其它機場[顺畅网络]
+- name: 日本島國
+  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/United_States.png
   url: https://www.gstatic.com/generate_204
   interval: 300
-  filter: 香港
+  tolerance: 50
+  tfo: true
   lazy: false
-- name: 日本島國
+  hidden: true
   type: url-test
-  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Japan.png
   filter: 日本
   use:
     - №.1_主機場[XMRth]
@@ -230,24 +242,27 @@ proxy-groups:
     - №.3_主機場[sakuracat]
     - 副機場[良心云]
     - 其它機場[顺畅网络]
+- name: 美利堅國
+  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/United_States.png
   url: https://www.gstatic.com/generate_204
   interval: 300
+  tolerance: 50
+  tfo: true
   lazy: false
-- name: 美利堅國
+  hidden: true
   type: url-test
-  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/United_States.png
+  filter: 美国
   use:
     - №.1_主機場[XMRth]
     - №.2_主機場[XMRth]
     - №.3_主機場[sakuracat]
     - 副機場[良心云]
     - 其它機場[顺畅网络]
-  filter: 美国
-  url: https://www.gstatic.com/generate_204
-  interval: 300
-  lazy: false
 - name: 其它節點
   icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/AAEX.png
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
   tfo: true
   lazy: false
   hidden: false
@@ -261,11 +276,13 @@ proxy-groups:
     - №.3_主機場[sakuracat]
 - name: 急救機場[飞鸟云]
   icon: https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Rookie.png
+  interval: 300
+  tolerance: 50
   tfo: true
   lazy: false
-  hidden: false
+  hidden: true
   type: url-test
-  url: https://cp.cloudflare.com/generate_204
+  url: https://www.gstatic.com/generate_204
   use: 
     - 急救機場[飞鸟云]
 #>>>>>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<<<<<<<
