@@ -216,7 +216,7 @@ proxy-groups:
   tolerance: 50
   tfo: true
   lazy: false
-  hidden: true
+  hidden: false
   type: url-test
   filter: 香港
   use:
@@ -226,13 +226,13 @@ proxy-groups:
     - 副機場[良心云]
     - 其它機場[顺畅网络]
 - name: 日本島國
-  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/United_States.png
+  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Japan.png
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   tfo: true
   lazy: false
-  hidden: true
+  hidden: false
   type: url-test
   filter: 日本
   use:
@@ -248,7 +248,7 @@ proxy-groups:
   tolerance: 50
   tfo: true
   lazy: false
-  hidden: true
+  hidden: false
   type: url-test
   filter: 美国
   use:
@@ -279,7 +279,7 @@ proxy-groups:
   tolerance: 50
   tfo: true
   lazy: false
-  hidden: true
+  hidden: false
   type: url-test
   url: https://www.gstatic.com/generate_204
   use: 
