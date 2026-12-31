@@ -112,6 +112,9 @@ dns:
     GEOSITE:meituan:
       - 119.29.29.29
       - '2402:4e00::'
+    RULE-SET:TikTok:
+      - https://cloudflare-dns.com/dns-query
+      - https://dns.google/dns-query
     GEOSITE:bytedance:
       - 180.184.1.1
     GEOSITE:cn:
@@ -396,6 +399,12 @@ rules:
   - RULE-SET,MY_REJECT,REJECT-DROP,no-resolve
   - RULE-SET,AD_Block,廣告攔截,no-resolve
   - GEOSITE,apple,DIRECT
+  - RULE-SET,MY_PROXY,國際互聯
+  - RULE-SET,AI,人工智能
+  - RULE-SET,TikTok,國際抖音
+  - GEOSITE,telegram,飛機電報
+  - GEOIP,TELEGRAM,飛機電報,no-resolve
+  #- GEOSITE,geolocation-!cn,國際互聯
   - RULE-SET,MY_DIRECT,DIRECT
   - GEOSITE,tencent,DIRECT
   - GEOSITE,alibaba,DIRECT
@@ -403,12 +412,6 @@ rules:
   - GEOSITE,jd,DIRECT
   - GEOSITE,meituan,DIRECT
   - GEOSITE,cn,DIRECT
-  - RULE-SET,MY_PROXY,國際互聯
-  - RULE-SET,AI,人工智能
-  - RULE-SET,TikTok,國際抖音
-  - GEOSITE,telegram,飛機電報
-  - GEOIP,TELEGRAM,飛機電報,no-resolve
-  #- GEOSITE,geolocation-!cn,國際互聯
   - RULE-SET,CN_ASN,DIRECT
   - GEOIP,CN,DIRECT,no-resolve
   #- NOT,[[OR,[[DST-PORT,80],[DST-PORT,443]]]],DIRECT
