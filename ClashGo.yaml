@@ -185,7 +185,6 @@ proxy-groups:
     - №.3_主機場[sakuracat]
     - 副機場[良心云]
     - 其它機場[顺畅网络]
-  filter: 香港
 - name: 國際抖音
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TikTok.png
   tfo: true
