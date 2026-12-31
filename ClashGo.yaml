@@ -113,6 +113,7 @@ dns:
       - '2402:4e00::'
     GEOSITE:bytedance:
       - 180.184.1.1
+      - 180.184.2.2
     GEOSITE:cn:
       - https://dns.alidns.com/dns-query
       - https://doh.pub/dns-query
