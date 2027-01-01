@@ -226,6 +226,19 @@ proxy-groups:
     - №.3_主機場[sakuracat]
     - 副機場[良心云]
     - 其它機場[顺畅网络]
+- name: 香港特區(直連)
+  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 20
+  tfo: true
+  lazy: false
+  hidden: false
+  type: url-test
+  filter: HK 0
+  use:
+    - №.1_主機場[XMRth]
+    # - №.2_主機場[XMRth]
 - name: 日本島國
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Japan.png
   url: https://www.gstatic.com/generate_204
@@ -294,9 +307,11 @@ proxy-providers:
 #>>>>>>⚠️url填寫機場訂閱⚠️<<<<<<#
     url: https://cdn2.xmrth.one/s/9dkc7icn1whs-dd913f47?clash=1
     interval: 86400
+    tfo: true
+    lazy: false
     health-check:
       enable: true
-      url: https://cp.cloudflare.com/generate_204
+      url: https://www.gstatic.com/generate_204
       interval: 600
  # №.2_主機場[XMRth]:
     #type: http
@@ -304,9 +319,11 @@ proxy-providers:
 #>>>>>>⚠️url填寫機場訂閱⚠️<<<<<<#
     #url: https://cf.xmrth.one/x/r16m08mn72rm-d7632f67?clash=1&neo=0&dns=1&ipv6=1
     #interval: 86400
+    #tfo: true
+    #lazy: false
     #health-check:
       #enable: true
-      #url: https://cp.cloudflare.com/generate_204
+      #url: https://www.gstatic.com/generate_204
       #interval: 600
   №.3_主機場[sakuracat]:
     type: http
@@ -314,9 +331,11 @@ proxy-providers:
 #>>>>>>⚠️url填寫機場訂閱⚠️<<<<<<#
     url: https://0b96e976-9ec3-44c0-aa2b-30bf8b0792ea.com/sabusuku?token=8afe4d207c7b329dfb7c7bb16cdbc9e6
     interval: 86400
+    tfo: true
+    lazy: false
     health-check:
       enable: true
-      url: https://cp.cloudflare.com/generate_204
+      url: https://www.gstatic.com/generate_204
       interval: 600
   副機場[良心云]:
     type: http
@@ -324,9 +343,11 @@ proxy-providers:
 #>>>>>>⚠️url填寫機場訂閱⚠️<<<<<<#
     url: https://7777699.xyz/api/v1/owo?OwO=0383ff2f085b21af3985fa80fd340bdd
     interval: 86400
+    tfo: true
+    lazy: false
     health-check:
       enable: true
-      url: https://cp.cloudflare.com/generate_204
+      url: https://www.gstatic.com/generate_204
       interval: 600
   急救機場[飞鸟云]:
     type: http
@@ -334,9 +355,11 @@ proxy-providers:
 #>>>>>>⚠️url填寫機場訂閱⚠️<<<<<<#
     url: https://sadvac.908970.xyz/api/v1/client/subscribe?token=0e79462ce42ab0413ed58d454329934e
     interval: 86400
+    tfo: true
+    lazy: false
     health-check:
       enable: true
-      url: https://cp.cloudflare.com/generate_204
+      url: https://www.gstatic.com/generate_204
       interval: 600
   其它機場[顺畅网络]:
     type: http
@@ -344,9 +367,11 @@ proxy-providers:
 #>>>>>>⚠️url填寫機場訂閱⚠️<<<<<<#
     url: https://scyydsbgw.xm-pass.one/feed/b28cb01956ada3db964c5107ee338c45
     interval: 86400
+    tfo: true
+    lazy: false
     health-check:
       enable: true
-      url: https://cp.cloudflare.com/generate_204
+      url: https://www.gstatic.com/generate_204
       interval: 600
 #>>>>>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<<<<<<<
 #>>>>>>>>>>>>>>>>>>>>>規則模板<<<<<<<<<<<<<<<<<<<<
