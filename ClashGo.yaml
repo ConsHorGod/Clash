@@ -182,7 +182,7 @@ proxy-groups:
   filter: 香港
   use:
     - №.1_主機場[XMRth]
-    - №.2_主機場[XMRth]
+    # - №.2_主機場[XMRth]
     - №.3_主機場[sakuracat]
     - 副機場[良心云]
     - 其它機場[顺畅网络]
@@ -222,7 +222,7 @@ proxy-groups:
   filter: 香港
   use:
     - №.1_主機場[XMRth]
-    - №.2_主機場[XMRth]
+    # - №.2_主機場[XMRth]
     - №.3_主機場[sakuracat]
     - 副機場[良心云]
     - 其它機場[顺畅网络]
@@ -238,7 +238,7 @@ proxy-groups:
   filter: 日本
   use:
     - №.1_主機場[XMRth]
-    - №.2_主機場[XMRth]
+    # - №.2_主機場[XMRth]
     - №.3_主機場[sakuracat]
     - 副機場[良心云]
     - 其它機場[顺畅网络]
@@ -254,7 +254,7 @@ proxy-groups:
   filter: 美国
   use:
     - №.1_主機場[XMRth]
-    - №.2_主機場[XMRth]
+    # - №.2_主機場[XMRth]
     - №.3_主機場[sakuracat]
     - 副機場[良心云]
     - 其它機場[顺畅网络]
@@ -270,7 +270,7 @@ proxy-groups:
   filter: ^[?!.*[US 0|JP 0|TW 0|过期|客户端|推荐|官网|失联|发布|流量|剩余|群|套餐|客服|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|香港|HK|Hong|川日|东京|大阪|泉日|埼玉|Japan|日本|JP]].*$
   use:
     - №.1_主機場[XMRth]
-    - №.2_主機場[XMRth]
+    # - №.2_主機場[XMRth]
     - 副機場[良心云]
     - 其它機場[顺畅网络]
     - №.3_主機場[sakuracat]
@@ -298,16 +298,16 @@ proxy-providers:
       enable: true
       url: https://cp.cloudflare.com/generate_204
       interval: 600
-  №.2_主機場[XMRth]:
-    type: http
-    path: ./provide/№.2_主機場.yml
+ # №.2_主機場[XMRth]:
+    #type: http
+    #path: ./provide/№.2_主機場.yml
 #>>>>>>⚠️url填寫機場訂閱⚠️<<<<<<#
-    url: https://cf.xmrth.one/x/r16m08mn72rm-d7632f67?clash=1&neo=0&dns=1&ipv6=1
-    interval: 86400
-    health-check:
-      enable: true
-      url: https://cp.cloudflare.com/generate_204
-      interval: 600
+    #url: https://cf.xmrth.one/x/r16m08mn72rm-d7632f67?clash=1&neo=0&dns=1&ipv6=1
+    #interval: 86400
+    #health-check:
+      #enable: true
+      #url: https://cp.cloudflare.com/generate_204
+      #interval: 600
   №.3_主機場[sakuracat]:
     type: http
     path: ./provide/№.3_主機場.yml
