@@ -308,18 +308,18 @@ proxy-providers:
       enable: true
       url: https://www.gstatic.com/generate_204
       interval: 600
- # №.2_主機場[XMRth]:
-    #type: http
-    #path: ./provide/№.2_主機場.yml
+  №.2_主機場[XMRth]:
+    type: http
+    path: ./provide/№.2_主機場.yml
 #>>>>>>⚠️url填寫機場訂閱⚠️<<<<<<#
-    #url: https://cf.xmrth.one/x/r16m08mn72rm-d7632f67?clash=1&neo=0&dns=1&ipv6=1
-    #interval: 86400
-    #tfo: true
-    #lazy: false
-    #health-check:
-      #enable: true
-      #url: https://www.gstatic.com/generate_204
-      #interval: 600
+    url: https://cf.xmrth.one/x/r16m08mn72rm-d7632f67?clash=1&neo=0&dns=1&ipv6=1
+    interval: 86400
+    tfo: true
+    lazy: false
+    health-check:
+      enable: true
+      url: https://www.gstatic.com/generate_204
+      interval: 600
   №.3_主機場[sakuracat]:
     type: http
     path: ./provide/№.3_主機場.yml
