@@ -149,6 +149,7 @@ proxy-groups:
   type: select
   proxies:
     - 香港特區
+    - 香港特區(直連)
     - 日本島國
     - 美利堅國
     - 其它節點
@@ -173,19 +174,13 @@ proxy-groups:
     - REJECT-DROP
 - name: 飛機電報
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Telegram.png
-  interval: 300
-  tolerance: 20
   tfo: true
   lazy: false
   hidden: false
-  type: url-test
-  filter: 香港
-  use:
-    - №.1_主機場[XMRth]
-    # - №.2_主機場[XMRth]
-    - №.3_主機場[sakuracat]
-    - 副機場[良心云]
-    - 其它機場[顺畅网络]
+  type: select
+  proxies:
+    - 香港特區
+    - 香港特區(直連)
 - name: 國際抖音
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TikTok.png
   tfo: true
