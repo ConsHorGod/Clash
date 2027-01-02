@@ -54,17 +54,6 @@ dns:
     - RULE-SET,iOS_PUSH,real-ip
     - RULE-SET,iOS_OTA,real-ip
     - GEOSITE,apple,real-ip
-    - RULE-SET,MY_DIRECT,real-ip
-    - GEOSITE,tencent,real-ip
-    - GEOSITE,alibaba,real-ip
-    - GEOSITE,jd,real-ip
-    - GEOSITE,meituan,real-ip
-    - GEOSITE,cn,real-ip
-    - RULE-SET,MY_PROXY,fake-ip
-    - RULE-SET,AI,fake-ip
-    - RULE-SET,TikTok,fake-ip
-    - GEOSITE,telegram,fake-ip
-    - MATCH,fake-ip
   default-nameserver:
     - 223.5.5.5
     - '2400:3200::1'
