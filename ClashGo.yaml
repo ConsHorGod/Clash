@@ -412,5 +412,5 @@ rules:
   - GEOSITE,cn,DIRECT
   - RULE-SET,CN_ASN,DIRECT
   - GEOIP,CN,DIRECT
-  - NOT,[[OR,[[DST-PORT,80],[DST-PORT,443]]]],DIRECT
+  - NOT,((DST-PORT,80/443)),DIRECT
   - MATCH,國際互聯,dns-failed
